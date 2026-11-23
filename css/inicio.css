@@ -166,30 +166,222 @@ header {
   display: block;
 }
 
-.inicio {
-  position: relative;
-  overflow: hidden;
-}
-
-.formaLaranja {
-  position: absolute;
-  width: 450px;
-  top: 0;
-  right: 0;
-  z-index: 0;
-}
-
-.formaBege {
-  position: absolute;
-  width: 300px;
-  bottom: 0;
-  left: 0;
-  z-index: 0;
-}
-
-.formaLaranja img,
-.formaBege img {
+.sobre {
   width: 100%;
-  height: auto;
-  display: block;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.tituloSobre {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  margin: 0;
+  text-align: center;
+}
+
+.paragrafoSobre {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0;
+  text-align: center;
+}
+
+.problema {
+  width: 100%;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.tituloProblema {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  margin: 0;
+  text-align: center;
+}
+
+.paragrafoProblema {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0;
+  text-align: center;
+}
+
+.comoFunciona {
+  width: 100%;
+  padding: 60px 20px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.tituloComoFunciona {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  margin: 0;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.etapa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.etapa i {
+  font-size: 24px;
+  color: var(--verde-escuro);
+  background-color: var(--branco);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.etapa p {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 180px;
+}
+
+.paginas {
+  width: 100%;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+.tituloPagina {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  margin: 0;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.paginas > p {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  margin: 0;
+  text-align: center;
+  grid-column: 1 / -1;
+}
+
+.paginaItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.paginaItem i {
+  font-size: 28px;
+  color: var(--verde-escuro);
+}
+
+.paginaItem h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin: 0;
+}
+
+.planos {
+  width: 100%;
+  padding: 60px 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.tituloPlanos {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--verde-escuro);
+  margin: 0;
+  text-align: center;
+  grid-column: 1/-1;
+}
+
+.paragrafoPlanos {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  line-height: 1.6;
+  margin: 0;
+  text-align: center;
+  grid-column: 1/-1;
+}
+
+.planoBasico {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.planoPremium {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.planos i {
+  font-size: 28px;
+  color: var(--verde-escuro);
+}
+
+.planoBasico h3,
+.planoPremium h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin: 0;
+}
+
+.planoBasico p,
+.planoPremium p {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  line-height: 1.5;
+  margin: 0;
+  max-width: 250px;
+  text-align: center;
 }
