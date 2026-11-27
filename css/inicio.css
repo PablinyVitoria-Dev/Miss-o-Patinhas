@@ -512,9 +512,10 @@ header {
 .rodape {
   position: relative;
   overflow: hidden;
+  white-space: nowrap;
 }
 
-.fundoRodape {
+.fundoRodape img {
   position: absolute;
   bottom: -20px;
   left: 0;
@@ -524,3 +525,105 @@ header {
   z-index: 0;
 }
 
+.rodapeLogo,
+.rodapeFrase,
+.rodapeMenu,
+.rodapeRedes,
+.rodapeDireitos {
+  position: relative;
+  z-index: 1;
+}
+
+.rodape {
+  position: relative;
+  width: 100%;
+  height: 177px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.fundoRodape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  z-index: 0;
+}
+
+.rodapeLogo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  display: block;
+}
+
+.rodapeLogo {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+  transform: translatey(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1;
+}
+
+.rodapeLogo h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--branco);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.rodapeFrase {
+  position: absolute;
+  left: 18%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.rodapeMenu {
+  position: absolute;
+  left: 42%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.rodapeRedes {
+  position: absolute;
+  left: 85%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.rodapeDireitos {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.rodapeFrase,
+.rodapeMenu a,
+.rodapeDireitos {
+  color: var(--branco);
+}
