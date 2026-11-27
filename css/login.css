@@ -11,7 +11,7 @@ body {
   /* background-color: ;  */
   display: flex;
   justify-content: center; /* Posiciona o elemento na horinzontal*/
-  background-image: url("../assets/icons/background\ \(1\).png");
+  background-image: url(../assets/icons/fundodelogin.svg);
   background-size: cover;
   background-position: bottom center;
   background-repeat: no-repeat;
