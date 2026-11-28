@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+.tituloHeader{
+  color: #24563D
+}
+
+h1{
+  color: #24563D;
+} 
+ 
+ 
+ .subtituloFiltros {
+  font-size: 2rem;
+  color: #2886578C;
+}
