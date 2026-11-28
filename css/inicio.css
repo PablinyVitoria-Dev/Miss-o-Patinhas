@@ -68,6 +68,13 @@ header {
   z-index: 1;
 }
 
+.menu a:hover {
+  background-color: var(--verde);
+  color: var(--branco);
+  padding: 8px 10px;
+  border-radius: 25px;
+}
+
 .linksMenu {
   display: flex;
   align-items: center;
@@ -626,4 +633,42 @@ header {
 .rodapeMenu a,
 .rodapeDireitos {
   color: var(--branco);
+}
+
+i {
+  transition: transform 0.3s ease;
+}
+
+i:hover {
+  transform: scale(1.2);
+}
+
+.comoFunciona i {
+  background-color: rgba(82, 125, 88, 0.2);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.planos i {
+  background-color: rgba(82, 125, 88, 0.2);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paginas i {
+  background-color: rgba(82, 125, 88, 0.2);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
