@@ -15,52 +15,100 @@
 
   <body>
     <main class="conteudoPrincipal">
-      <header class="cabecalho">
-        <nav class="menu">
-          <div class="logo">
-            <img
-              src="/Miss-o-Patinhas/assets/icons/logo patinhas sem fundo.png"
-              alt="Logo do site"
-            />
-            <h2 class="nomeLogo">Missão patinhas</h2>
-          </div>
+      <div class="topo">
+        <svg
+          class="ondas"
+          viewBox="0 0 1440 1024"
+          preserveAspectRatio="none"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient
+              id="gradLaranja"
+              x1="-15.199"
+              y1="334.167"
+              x2="1439.8"
+              y2="876.167"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stop-color="#D1824C" />
+              <stop offset="0.33" stop-color="#D98B52" />
+              <stop offset="0.66" stop-color="#E6A15C" />
+              <stop offset="1" stop-color="#F2C6A0" />
+            </linearGradient>
 
-          <div class="linksMenu">
-            <a class="linkMenu" href="#">Início</a>
-            <a class="linkMenu" href="#">Mural</a>
-            <a class="linkMenu" href="#">Cadastro</a>
-            <a class="linkMenu" href="#">Detalhes do Animal</a>
-          </div>
+            <linearGradient
+              id="gradBege"
+              x1="-3.69903"
+              y1="768.167"
+              x2="1439.8"
+              y2="444.167"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stop-color="#FFF0E5" />
+              <stop offset="0.5" stop-color="#FFE8D9" />
+              <stop offset="1" stop-color="#FFDCC9" />
+            </linearGradient>
+          </defs>
 
-          <div class="botoesMenu">
-            <a class="login" href="login.html">Login</a>
-            <a class="cadastro" href="cadastrologin.html">Cadastre-se</a>
-          </div>
-        </nav>
-      </header>
-
-      <div class="formaLaranja"></div>
-      <div class="formaBege"></div>
-      <section class="inicio">
-        <div class="inicioTexto">
-          <h1 class="tituloInicio">Juntos Pelos Animais!</h1>
-
-          <p class="paragrafoInicio">
-            O Missão Patinhas conecta pessoas que querem ajudar animais perdidos
-            ou encontrados, facilitando a divulgação e o reencontro com suas
-            famílias.
-          </p>
-
-          <a href="mural.html" class="botaoMural">Conheça o Mural</a>
-        </div>
-
-        <div class="inicioImagens">
-          <img
-            src="/Miss-o-Patinhas/assets/icons/gato e cachorro e tals.png"
-            alt="Cachorro e gato"
+          <path
+            d="M-0.199034 -21.3333H1439.8V974.423C1439.8 974.423 1370.8 757.917 1070.8 962.667C770.801 1167.42 461.801 751.033 184.301 846.41C-93.1991 941.787 -0.199034 1023.67 -0.199034 1023.67V-21.3333Z"
+            fill="url(#gradLaranja)"
           />
-        </div>
-      </section>
+
+          <path
+            d="M-0.199043 212.667C135.801 61.6667 328.801 258.667 488.301 279.167C647.801 299.667 932.3 206.667 982.301 -6.33334C1032.3 -219.333 1439.8 -6.33334 1439.8 -6.33334V707.667L1174.3 795.167C1174.3 795.167 1021.01 872.701 914.301 884.167C664.503 911.007 599.301 679.167 341.801 679.167C84.301 679.167 -47.699 815.167 -47.699 815.167C-47.699 815.167 -136.199 363.667 -0.199043 212.667Z"
+            fill="url(#gradBege)"
+          />
+        </svg>
+
+        <header class="cabecalho">
+          <nav class="menu">
+            <div class="logo">
+              <img
+                src="/Miss-o-Patinhas/assets/icons/logo patinhas sem fundo.png"
+                alt="Logo do site"
+              />
+              <h2 class="nomeLogo">Missão patinhas</h2>
+            </div>
+
+            <div class="linksMenu">
+              <a class="linkMenu" href="#">Início</a>
+              <a class="linkMenu" href="#">Mural</a>
+              <a class="linkMenu" href="#">Cadastro</a>
+              <a class="linkMenu" href="#">Detalhes do Animal</a>
+            </div>
+
+            <div class="botoesMenu">
+              <a class="login" href="login.html">Login</a>
+              <a class="cadastro" href="cadastrologin.html">Cadastre-se</a>
+            </div>
+          </nav>
+        </header>
+
+        <section class="inicio">
+          <div class="inicioTexto">
+            <h1 class="tituloInicio">Juntos Pelos Animais!</h1>
+
+            <p class="paragrafoInicio">
+              O Missão Patinhas conecta pessoas que querem ajudar animais
+              perdidos ou encontrados, facilitando a divulgação e o reencontro
+              com suas famílias.
+            </p>
+
+            <a href="mural.html" class="botaoMural">Conheça o Mural</a>
+          </div>
+
+          <div class="inicioImagens">
+            <img
+              src="/Miss-o-Patinhas/assets/icons/gato e cachorro e tals.png"
+              alt="Cachorro e gato"
+            />
+          </div>
+        </section>
+      </div>
 
       <section class="sobre">
         <h2 class="tituloSobre">Sobre o Projeto</h2>
@@ -164,6 +212,11 @@
     </main>
 
     <footer class="rodape">
+      <img
+        class="fundoRodape"
+        src="/Miss-o-Patinhas/assets/icons/footer.png"
+        alt="Fundo com gradiente"
+      />
       <div class="rodapeLogo">
         <img
           src="/Miss-o-Patinhas/assets/icons/logo patinhas sem fundo.png"

@@ -21,6 +21,25 @@ body {
   overflow-x: hidden;
 }
 
+.topo {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  aspect-ratio: 1440 / 1024;
+}
+
+.ondas {
+  position: absolute;
+  top: 0;
+  left: -3%;
+  width: 106%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
 header {
   width: 100%;
   padding: 10px 15px;
@@ -33,7 +52,7 @@ header {
   position: relative;
   display: flex;
   justify-content: center;
-  z-index: 1;
+  z-index: 2;
 }
 
 .menu {
@@ -98,13 +117,14 @@ header {
 
 .inicio {
   width: 100%;
-  min-height: 400px;
+  flex: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 30px;
   position: relative;
-  overflow: hidden;
-  padding: 30px 40px;
+  z-index: 1;
+  padding: 40px 6% 14%;
 }
 
 .inicioTexto {
@@ -155,7 +175,18 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  position: relative;
   z-index: 1;
+}
+
+.inicioImagens::before {
+  content: '';
+  position: absolute;
+  width: 90%;
+  aspect-ratio: 1 / 1;
+  background: var(--branco);
+  border-radius: 58% 42% 55% 45% / 48% 55% 45% 52%;
+  z-index: -1;
 }
 
 .inicioImagens img {
@@ -277,6 +308,7 @@ header {
   gap: 20px;
   text-align: center;
 }
+
 .tituloPagina {
   font-size: 28px;
   font-weight: 700;
@@ -331,7 +363,7 @@ header {
   color: var(--verde-escuro);
   margin: 0;
   text-align: center;
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
 }
 
 .paragrafoPlanos {
@@ -341,18 +373,10 @@ header {
   line-height: 1.6;
   margin: 0;
   text-align: center;
-  grid-column: 1/-1;
+  grid-column: 1 / -1;
 }
 
-.planoBasico {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  padding: 25px;
-  text-align: center;
-}
-
+.planoBasico,
 .planoPremium {
   display: flex;
   flex-direction: column;
@@ -384,4 +408,222 @@ header {
   margin: 0;
   max-width: 250px;
   text-align: center;
+}
+
+.sobre,
+.problema,
+.comoFunciona,
+.paginas,
+.planos {
+  padding-top: 150px;
+  padding-bottom: 150px;
+}
+
+.rodapeLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.rodapeLogo img {
+  width: 55px;
+  height: auto;
+  object-fit: contain;
+}
+
+.rodapeLogo h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--verde-escuro);
+  margin: 0;
+}
+
+.rodapeFrase {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--verde-escuro);
+  margin: 0;
+}
+
+.rodapeFrase i {
+  color: var(--laranja-instagram);
+  font-size: 13px;
+  margin-left: 4px;
+}
+
+.rodapeMenu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.rodapeMenu a {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--verde-escuro);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.rodapeMenu a:hover {
+  color: var(--laranja);
+}
+
+.rodapeRedes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.rodapeRedes a {
+  color: var(--branco);
+  background-color: var(--laranja-instagram);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.rodapeRedes i {
+  font-size: 18px;
+}
+
+.rodapeDireitos {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--letras-meio-preta);
+  margin: 0;
+  text-align: center;
+}
+
+.fundoRodape {
+  width: 100%;
+  height: 177px;
+  object-fit: cover;
+  display: block;
+}
+
+.rodape {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.fundoRodape img {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  width: 100%;
+  height: 177px;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.rodapeLogo,
+.rodapeFrase,
+.rodapeMenu,
+.rodapeRedes,
+.rodapeDireitos {
+  position: relative;
+  z-index: 1;
+}
+
+.rodape {
+  position: relative;
+  width: 100%;
+  height: 177px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.fundoRodape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  z-index: 0;
+}
+
+.rodapeLogo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  display: block;
+}
+
+.rodapeLogo {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+  transform: translatey(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1;
+}
+
+.rodapeLogo h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--branco);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.rodapeFrase {
+  position: absolute;
+  left: 18%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.rodapeMenu {
+  position: absolute;
+  left: 42%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.rodapeRedes {
+  position: absolute;
+  left: 85%;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.rodapeDireitos {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+.rodapeFrase,
+.rodapeMenu a,
+.rodapeDireitos {
+  color: var(--branco);
 }
