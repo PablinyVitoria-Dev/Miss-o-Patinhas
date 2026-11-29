@@ -672,3 +672,96 @@ i:hover {
   align-items: center;
   justify-content: center;
 }
+
+.perfil {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #e8e8e2;
+  color: var(--verde-escuro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  position: static;
+  transform: none;
+  flex-shrink: 0;
+}
+
+.perfil:hover {
+  transform: scale(1.08);
+}
+
+.popupLogin {
+  position: fixed;
+  inset: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.conteudoPopup {
+  background-color: var(--branco);
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.conteudoPopup h2 {
+  color: var(--verde-escuro);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.conteudoPopup p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.botoesPopup {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.botoesPopup a {
+  background-color: var(--verde);
+  color: var(--branco);
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.botoesPopup a:hover {
+  background-color: var(--verde-escuro);
+}
+
+.botoesPopup button {
+  background-color: #e8e8e2;
+  color: var(--verde-escuro);
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.botoesPopup button:hover {
+  background-color: #d8d8d0;
+}
+
+.popupLogin[hidden] {
+  display: none;
+}

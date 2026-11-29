@@ -72,24 +72,52 @@
               />
               <h2 class="nomeLogo">Missão patinhas</h2>
             </div>
-<div class="linksMenu">
-  <a class="linkMenu" href="#">Início</a>
-  <a class="linkMenu" href="#">Mural</a>
-  <a class="linkMenu" href="#">Cadastro</a>
-  <a class="linkMenu" href="#">Detalhes do Animal</a>
-</div>
 
-<div class="botoesMenu" id="botoesDeslogado">
-  <a class="login" href="login.html">Login</a>
-  <a class="cadastro" href="cadastrologin.html">Cadastre-se</a>
-</div>
+            <div class="linksMenu">
+              <a class="linkMenu" href="/Miss-o-Patinhas/pages/inicio.html">
+                Início
+              </a>
 
-<div class="botoesMenu" id="botoesLogado" hidden>
-  <a class="planos" href="planos.html">Planos</a>
-  <a class="sair" href="#" id="botaoSair">Sair</a>
-</div>
+              <a
+                class="linkMenu"
+                href="/Miss-o-Patinhas/pages/mural.html"
+                onclick="verificarLogin(event)"
+              >
+                Mural
+              </a>
 
-</nav>
+              <a
+                class="linkMenu"
+                href="/Miss-o-Patinhas/CadastroPet.html"
+                onclick="verificarLogin(event)"
+              >
+                Cadastro
+              </a>
+
+              <a
+                class="linkMenu"
+                href="/Miss-o-Patinhas/pages/detalhesanimal.html"
+                onclick="verificarLogin(event)"
+              >
+                Detalhes do Animal
+              </a>
+
+              <a class="linkMenu" href="planos.html" id="linkPlanos" hidden>
+                Planos
+              </a>
+            </div>
+
+            <div class="botoesMenu" id="botoesDeslogado">
+              <a class="login" href="login.html">Login</a>
+              <a class="cadastro" href="cadastrologin.html">Cadastre-se</a>
+            </div>
+
+            <div class="botoesMenu" id="botoesLogado" hidden>
+              <a class="perfil" href="perfil.html" aria-label="Meu perfil">
+                <i class="fa-solid fa-user"></i>
+              </a>
+            </div>
+          </nav>
         </header>
 
         <section class="inicio">
@@ -251,5 +279,20 @@
         © 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
+
+    <div class="popupLogin" id="popupLogin" hidden>
+      <div class="conteudoPopup">
+        <h2>Você precisa fazer login!</h2>
+
+        <p>Entre na sua conta para acessar essa funcionalidade.</p>
+
+        <div class="botoesPopup">
+          <a href="login.html">Fazer login</a>
+          <button type="button" id="fecharPopup">Agora não</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/Miss-o-Patinhas/js/inicio.js"></script>
   </body>
 </html>
