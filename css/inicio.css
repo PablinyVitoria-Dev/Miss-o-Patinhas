@@ -765,3 +765,321 @@ i:hover {
 .popupLogin[hidden] {
   display: none;
 }
+
+@media (max-width: 768px) {
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .linksMenu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .botoesMenu {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  .menu {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .linksMenu {
+    gap: 10px;
+  }
+
+  .linksMenu a {
+    font-size: 11px;
+  }
+
+  .inicio {
+    padding-left: 4%;
+    padding-right: 4%;
+    gap: 20px;
+  }
+
+  .tituloInicio {
+    font-size: 30px;
+  }
+
+  .sobre,
+  .problema,
+  .comoFunciona,
+  .paginas,
+  .planos {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .rodapeMenu {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topo {
+    aspect-ratio: auto;
+  }
+
+  .ondas {
+    height: 100%;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .linksMenu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .inicio {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 6%;
+    gap: 30px;
+  }
+
+  .inicioTexto,
+  .inicioImagens {
+    width: 100%;
+  }
+
+  .inicioTexto {
+    align-items: center;
+  }
+
+  .botaoMural {
+    align-self: center;
+  }
+
+  .inicioImagens img {
+    max-width: 350px;
+  }
+
+  .comoFunciona {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .paginas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rodape {
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 30px 15px 45px;
+    white-space: normal;
+  }
+
+  .rodapeLogo,
+  .rodapeFrase,
+  .rodapeMenu,
+  .rodapeRedes,
+  .rodapeDireitos {
+    position: relative;
+    left: auto;
+    top: auto;
+    bottom: auto;
+    transform: none;
+    width: auto;
+    text-align: center;
+  }
+
+  .rodapeMenu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .rodapeDireitos {
+    white-space: normal;
+  }
+
+  .inicioImagens::before {
+    width: 75%;
+  }
+}
+
+@media (max-width: 480px) {
+  header,
+  .cabecalho {
+    padding: 8px;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px;
+  }
+
+  .linksMenu {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .inicio {
+    padding: 45px 20px;
+  }
+
+  .tituloInicio {
+    font-size: 27px;
+  }
+
+  .paragrafoInicio {
+    font-size: 14px;
+  }
+
+  .inicioImagens img {
+    max-width: 280px;
+  }
+
+  .sobre,
+  .problema,
+  .comoFunciona,
+  .paginas,
+  .planos {
+    padding: 65px 20px;
+  }
+
+  .tituloSobre,
+  .tituloProblema,
+  .tituloComoFunciona,
+  .tituloPagina,
+  .tituloPlanos {
+    font-size: 23px;
+  }
+
+  .paragrafoSobre,
+  .paragrafoProblema,
+  .paragrafoPlanos {
+    font-size: 14px;
+  }
+
+  .comoFunciona,
+  .paginas,
+  .planos {
+    grid-template-columns: 1fr;
+  }
+
+  .tituloComoFunciona,
+  .tituloPagina,
+  .tituloPlanos,
+  .paginas > p,
+  .paragrafoPlanos {
+    grid-column: 1;
+  }
+
+  .rodapeLogo h3 {
+    font-size: 16px;
+  }
+
+  .rodapeMenu {
+    gap: 12px;
+  }
+
+  .rodapeMenu a {
+    font-size: 12px;
+  }
+
+  .conteudoPopup {
+    padding: 25px 18px;
+  }
+
+  .conteudoPopup h2 {
+    font-size: 19px;
+  }
+
+  .botoesPopup {
+    flex-wrap: wrap;
+  }
+
+  .inicioImagens::before {
+    width: 65%;
+  }
+}
+
+@media (max-width: 320px) {
+  .tituloInicio {
+    font-size: 23px;
+  }
+
+  .paragrafoInicio {
+    font-size: 13px;
+  }
+
+  .inicioImagens img {
+    max-width: 230px;
+  }
+
+  .rodapeMenu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .botoesPopup {
+    flex-direction: column;
+  }
+}
+
+.botaoMenu {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--verde-escuro);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (min-width: 614px) and (max-width: 767px) {
+  .inicioImagens::before {
+    width: 70%;
+  }
+}
+
+.botaoMenu {
+  display: block;
+}
+
+.linksMenu,
+.botoesMenu {
+  display: none;
+  width: 100%;
+}
+
+.menu.aberto .linksMenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu.aberto .botoesMenu:not([hidden]) {
+  display: flex;
+  justify-content: center;
+}
+
+[hidden] {
+  display: none !important;
+}

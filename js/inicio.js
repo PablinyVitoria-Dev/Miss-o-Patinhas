@@ -30,3 +30,17 @@ const fecharPopup = document.getElementById('fecharPopup');
 fecharPopup.addEventListener('click', function () {
   popupLogin.hidden = true;
 });
+
+const botaoMenu = document.getElementById('botaoMenu');
+const menu = document.querySelector('.menu');
+
+botaoMenu.addEventListener('click', function () {
+  menu.classList.toggle('aberto');
+
+  const aberto = menu.classList.contains('aberto');
+
+  botaoMenu.setAttribute('aria-expanded', aberto);
+  botaoMenu.innerHTML = aberto
+    ? '<i class="fa-solid fa-xmark"></i>'
+    : '<i class="fa-solid fa-bars"></i>';
+});
