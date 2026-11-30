@@ -427,30 +427,43 @@ header {
 }
 
 .rodapeLogo {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+  z-index: 1;
 }
 
 .rodapeLogo img {
-  width: 55px;
-  height: auto;
+  width: 45px;
+  height: 45px;
   object-fit: contain;
+  display: block;
 }
 
 .rodapeLogo h3 {
   font-size: 18px;
   font-weight: 600;
-  color: var(--verde-escuro);
+  color: var(--branco);
   margin: 0;
+  white-space: nowrap;
 }
 
 .rodapeFrase {
+  position: absolute;
+  left: 18%;
+  top: 50%;
+  transform: translateY(-50%);
   font-size: 14px;
   font-weight: 500;
-  color: var(--verde-escuro);
+  color: var(--branco);
   margin: 0;
+  white-space: nowrap;
+  z-index: 1;
 }
 
 .rodapeFrase i {
@@ -460,16 +473,21 @@ header {
 }
 
 .rodapeMenu {
+  position: absolute;
+  left: 42%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 25px;
+  gap: 20px;
+  z-index: 1;
+  white-space: nowrap;
 }
 
 .rodapeMenu a {
   font-size: 13px;
   font-weight: 500;
-  color: var(--verde-escuro);
+  color: var(--branco);
   text-decoration: none;
   transition: 0.3s;
 }
@@ -479,10 +497,14 @@ header {
 }
 
 .rodapeRedes {
+  position: absolute;
+  left: 85%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  z-index: 1;
 }
 
 .rodapeRedes a {
@@ -502,50 +524,17 @@ header {
 }
 
 .rodapeDireitos {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
   font-size: 11px;
   font-weight: 400;
-  color: var(--letras-meio-preta);
+  color: var(--branco);
   margin: 0;
-  text-align: center;
-}
-
-.fundoRodape {
-  width: 100%;
-  height: 177px;
-  object-fit: cover;
-  display: block;
-}
-
-.rodape {
-  position: relative;
-  overflow: hidden;
-  white-space: nowrap;
-}
-
-.fundoRodape img {
-  position: absolute;
-  bottom: -20px;
-  left: 0;
-  width: 100%;
-  height: 177px;
-  object-fit: cover;
-  z-index: 0;
-}
-
-.rodapeLogo,
-.rodapeFrase,
-.rodapeMenu,
-.rodapeRedes,
-.rodapeDireitos {
-  position: relative;
   z-index: 1;
-}
-
-.rodape {
-  position: relative;
-  width: 100%;
-  height: 177px;
-  overflow: hidden;
   white-space: nowrap;
 }
 
@@ -554,85 +543,16 @@ header {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: fill;
+  object-fit: cover;
   z-index: 0;
 }
 
-.rodapeLogo img {
-  width: 45px;
-  height: 45px;
-  object-fit: contain;
-  display: block;
-}
-
-.rodapeLogo {
-  position: absolute;
-  left: 2%;
-  top: 50%;
-  transform: translatey(-50%);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  z-index: 1;
-}
-
-.rodapeLogo h3 {
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--branco);
-  margin: 0;
-  white-space: nowrap;
-}
-
-.rodapeFrase {
-  position: absolute;
-  left: 18%;
-  top: 50%;
-  transform: translateY(-50%);
-  margin: 0;
-  white-space: nowrap;
-  z-index: 1;
-}
-
-.rodapeMenu {
-  position: absolute;
-  left: 42%;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  z-index: 1;
-  white-space: nowrap;
-}
-
-.rodapeRedes {
-  position: absolute;
-  left: 85%;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1;
-}
-
-.rodapeDireitos {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
+.rodape {
+  position: relative;
   width: 100%;
-  text-align: center;
-  margin: 0;
-  z-index: 1;
+  height: 177px;
+  overflow: hidden;
   white-space: nowrap;
-}
-
-.rodapeFrase,
-.rodapeMenu a,
-.rodapeDireitos {
-  color: var(--branco);
 }
 
 i {
@@ -643,26 +563,8 @@ i:hover {
   transform: scale(1.2);
 }
 
-.comoFunciona i {
-  background-color: rgba(82, 125, 88, 0.2);
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.planos i {
-  background-color: rgba(82, 125, 88, 0.2);
-  width: 45px;
-  height: 45px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
+.comoFunciona i,
+.planos i,
 .paginas i {
   background-color: rgba(82, 125, 88, 0.2);
   width: 45px;
@@ -762,26 +664,18 @@ i:hover {
   background-color: #d8d8d0;
 }
 
-.popupLogin[hidden] {
+.botaoMenu {
   display: none;
+  background: none;
+  border: none;
+  color: var(--verde-escuro);
+  font-size: 24px;
+  cursor: pointer;
 }
 
-@media (max-width: 768px) {
-  .menu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .linksMenu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .botoesMenu {
-    justify-content: center;
-  }
+.popupLogin[hidden],
+[hidden] {
+  display: none !important;
 }
 
 @media (max-width: 1024px) {
@@ -822,25 +716,69 @@ i:hover {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 787px) {
+  .botaoMenu {
+    display: block;
+  }
+
+  .menu {
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .menu .botaoMenu {
+    display: block;
+    margin-left: auto;
+  }
+
+  .linksMenu,
+  .botoesMenu {
+    display: none;
+    width: 100%;
+  }
+
+  .menu.aberto {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    padding: 15px 18px 20px;
+  }
+
+  .menu.aberto .logo {
+    width: 100%;
+    padding-right: 40px;
+  }
+
+  .menu.aberto .botaoMenu {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    margin: 0;
+    padding: 5px;
+  }
+
+  .menu.aberto .linksMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .menu.aberto .botoesMenu:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
   .topo {
     aspect-ratio: auto;
   }
 
   .ondas {
     height: 100%;
-  }
-
-  .menu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
-
-  .linksMenu {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
   }
 
   .inicio {
@@ -910,9 +848,11 @@ i:hover {
   .rodapeDireitos {
     white-space: normal;
   }
+}
 
+@media (min-width: 614px) and (max-width: 767px) {
   .inicioImagens::before {
-    width: 75%;
+    width: 70%;
   }
 }
 
@@ -923,16 +863,7 @@ i:hover {
   }
 
   .menu {
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
     padding: 15px 10px;
-  }
-
-  .linksMenu {
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
   }
 
   .logo img {
@@ -1042,44 +973,4 @@ i:hover {
   .botoesPopup {
     flex-direction: column;
   }
-}
-
-.botaoMenu {
-  display: none;
-  background: none;
-  border: none;
-  color: var(--verde-escuro);
-  font-size: 24px;
-  cursor: pointer;
-}
-
-@media (min-width: 614px) and (max-width: 767px) {
-  .inicioImagens::before {
-    width: 70%;
-  }
-}
-
-.botaoMenu {
-  display: block;
-}
-
-.linksMenu,
-.botoesMenu {
-  display: none;
-  width: 100%;
-}
-
-.menu.aberto .linksMenu {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.menu.aberto .botoesMenu:not([hidden]) {
-  display: flex;
-  justify-content: center;
-}
-
-[hidden] {
-  display: none !important;
 }

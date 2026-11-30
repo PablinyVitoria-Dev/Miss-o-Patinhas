@@ -40,7 +40,22 @@ botaoMenu.addEventListener('click', function () {
   const aberto = menu.classList.contains('aberto');
 
   botaoMenu.setAttribute('aria-expanded', aberto);
+
+  botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+
   botaoMenu.innerHTML = aberto
     ? '<i class="fa-solid fa-xmark"></i>'
     : '<i class="fa-solid fa-bars"></i>';
+});
+
+const linksMenu = document.querySelectorAll('.linksMenu a');
+
+linksMenu.forEach(function (link) {
+  link.addEventListener('click', function () {
+    menu.classList.remove('aberto');
+
+    botaoMenu.setAttribute('aria-expanded', 'false');
+    botaoMenu.setAttribute('aria-label', 'Abrir menu');
+    botaoMenu.innerHTML = '<i class="fa-solid fa-bars"></i>';
+  });
 });
