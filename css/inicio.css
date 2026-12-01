@@ -68,6 +68,13 @@ header {
   z-index: 1;
 }
 
+.menu a:hover {
+  background-color: var(--verde);
+  color: var(--branco);
+  padding: 8px 10px;
+  border-radius: 25px;
+}
+
 .linksMenu {
   display: flex;
   align-items: center;
@@ -420,30 +427,43 @@ header {
 }
 
 .rodapeLogo {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
+  z-index: 1;
 }
 
 .rodapeLogo img {
-  width: 55px;
-  height: auto;
+  width: 45px;
+  height: 45px;
   object-fit: contain;
+  display: block;
 }
 
 .rodapeLogo h3 {
   font-size: 18px;
   font-weight: 600;
-  color: var(--verde-escuro);
+  color: var(--branco);
   margin: 0;
+  white-space: nowrap;
 }
 
 .rodapeFrase {
+  position: absolute;
+  left: 18%;
+  top: 50%;
+  transform: translateY(-50%);
   font-size: 14px;
   font-weight: 500;
-  color: var(--verde-escuro);
+  color: var(--branco);
   margin: 0;
+  white-space: nowrap;
+  z-index: 1;
 }
 
 .rodapeFrase i {
@@ -453,16 +473,21 @@ header {
 }
 
 .rodapeMenu {
+  position: absolute;
+  left: 42%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 25px;
+  gap: 20px;
+  z-index: 1;
+  white-space: nowrap;
 }
 
 .rodapeMenu a {
   font-size: 13px;
   font-weight: 500;
-  color: var(--verde-escuro);
+  color: var(--branco);
   text-decoration: none;
   transition: 0.3s;
 }
@@ -472,10 +497,14 @@ header {
 }
 
 .rodapeRedes {
+  position: absolute;
+  left: 85%;
+  top: 50%;
+  transform: translateY(-50%);
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  z-index: 1;
 }
 
 .rodapeRedes a {
@@ -495,50 +524,17 @@ header {
 }
 
 .rodapeDireitos {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
   font-size: 11px;
   font-weight: 400;
-  color: var(--letras-meio-preta);
+  color: var(--branco);
   margin: 0;
-  text-align: center;
-}
-
-.fundoRodape {
-  width: 100%;
-  height: 177px;
-  object-fit: cover;
-  display: block;
-}
-
-.rodape {
-  position: relative;
-  overflow: hidden;
-  white-space: nowrap;
-}
-
-.fundoRodape img {
-  position: absolute;
-  bottom: -20px;
-  left: 0;
-  width: 100%;
-  height: 177px;
-  object-fit: cover;
-  z-index: 0;
-}
-
-.rodapeLogo,
-.rodapeFrase,
-.rodapeMenu,
-.rodapeRedes,
-.rodapeDireitos {
-  position: relative;
   z-index: 1;
-}
-
-.rodape {
-  position: relative;
-  width: 100%;
-  height: 177px;
-  overflow: hidden;
   white-space: nowrap;
 }
 
@@ -547,83 +543,434 @@ header {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: fill;
+  object-fit: cover;
   z-index: 0;
 }
 
-.rodapeLogo img {
+.rodape {
+  position: relative;
+  width: 100%;
+  height: 177px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+i {
+  transition: transform 0.3s ease;
+}
+
+i:hover {
+  transform: scale(1.2);
+}
+
+.comoFunciona i,
+.planos i,
+.paginas i {
+  background-color: rgba(82, 125, 88, 0.2);
   width: 45px;
   height: 45px;
-  object-fit: contain;
-  display: block;
-}
-
-.rodapeLogo {
-  position: absolute;
-  left: 2%;
-  top: 50%;
-  transform: translatey(-50%);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  z-index: 1;
-}
-
-.rodapeLogo h3 {
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--branco);
-  margin: 0;
-  white-space: nowrap;
-}
-
-.rodapeFrase {
-  position: absolute;
-  left: 18%;
-  top: 50%;
-  transform: translateY(-50%);
-  margin: 0;
-  white-space: nowrap;
-  z-index: 1;
-}
-
-.rodapeMenu {
-  position: absolute;
-  left: 42%;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  z-index: 1;
-  white-space: nowrap;
-}
-
-.rodapeRedes {
-  position: absolute;
-  left: 85%;
-  top: 50%;
-  transform: translateY(-50%);
+  border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  z-index: 1;
 }
 
-.rodapeDireitos {
-  position: absolute;
-  bottom: 12px;
-  left: 50%;
-  transform: translateX(-50%);
+.perfil {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #e8e8e2;
+  color: var(--verde-escuro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+  position: static;
+  transform: none;
+  flex-shrink: 0;
+}
+
+.perfil:hover {
+  transform: scale(1.08);
+}
+
+.popupLogin {
+  position: fixed;
+  inset: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.conteudoPopup {
+  background-color: var(--branco);
   width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
   text-align: center;
-  margin: 0;
-  z-index: 1;
-  white-space: nowrap;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
 }
 
-.rodapeFrase,
-.rodapeMenu a,
-.rodapeDireitos {
+.conteudoPopup h2 {
+  color: var(--verde-escuro);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.conteudoPopup p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.botoesPopup {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.botoesPopup a {
+  background-color: var(--verde);
   color: var(--branco);
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.botoesPopup a:hover {
+  background-color: var(--verde-escuro);
+}
+
+.botoesPopup button {
+  background-color: #e8e8e2;
+  color: var(--verde-escuro);
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.botoesPopup button:hover {
+  background-color: #d8d8d0;
+}
+
+.botaoMenu {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--verde-escuro);
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.popupLogin[hidden],
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 1024px) {
+  .menu {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .linksMenu {
+    gap: 10px;
+  }
+
+  .linksMenu a {
+    font-size: 11px;
+  }
+
+  .inicio {
+    padding-left: 4%;
+    padding-right: 4%;
+    gap: 20px;
+  }
+
+  .tituloInicio {
+    font-size: 30px;
+  }
+
+  .sobre,
+  .problema,
+  .comoFunciona,
+  .paginas,
+  .planos {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .rodapeMenu {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 787px) {
+  .botaoMenu {
+    display: block;
+  }
+
+  .menu {
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .menu .botaoMenu {
+    display: block;
+    margin-left: auto;
+  }
+
+  .linksMenu,
+  .botoesMenu {
+    display: none;
+    width: 100%;
+  }
+
+  .menu.aberto {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    padding: 15px 18px 20px;
+  }
+
+  .menu.aberto .logo {
+    width: 100%;
+    padding-right: 40px;
+  }
+
+  .menu.aberto .botaoMenu {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    margin: 0;
+    padding: 5px;
+  }
+
+  .menu.aberto .linksMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .menu.aberto .botoesMenu:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .topo {
+    aspect-ratio: auto;
+  }
+
+  .ondas {
+    height: 100%;
+  }
+
+  .inicio {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 60px 6%;
+    gap: 30px;
+  }
+
+  .inicioTexto,
+  .inicioImagens {
+    width: 100%;
+  }
+
+  .inicioTexto {
+    align-items: center;
+  }
+
+  .botaoMural {
+    align-self: center;
+  }
+
+  .inicioImagens img {
+    max-width: 350px;
+  }
+
+  .comoFunciona {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .paginas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rodape {
+    height: auto;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 30px 15px 45px;
+    white-space: normal;
+  }
+
+  .rodapeLogo,
+  .rodapeFrase,
+  .rodapeMenu,
+  .rodapeRedes,
+  .rodapeDireitos {
+    position: relative;
+    left: auto;
+    top: auto;
+    bottom: auto;
+    transform: none;
+    width: auto;
+    text-align: center;
+  }
+
+  .rodapeMenu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .rodapeDireitos {
+    white-space: normal;
+  }
+}
+
+@media (min-width: 614px) and (max-width: 767px) {
+  .inicioImagens::before {
+    width: 70%;
+  }
+}
+
+@media (max-width: 480px) {
+  header,
+  .cabecalho {
+    padding: 8px;
+  }
+
+  .menu {
+    padding: 15px 10px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .inicio {
+    padding: 45px 20px;
+  }
+
+  .tituloInicio {
+    font-size: 27px;
+  }
+
+  .paragrafoInicio {
+    font-size: 14px;
+  }
+
+  .inicioImagens img {
+    max-width: 280px;
+  }
+
+  .sobre,
+  .problema,
+  .comoFunciona,
+  .paginas,
+  .planos {
+    padding: 65px 20px;
+  }
+
+  .tituloSobre,
+  .tituloProblema,
+  .tituloComoFunciona,
+  .tituloPagina,
+  .tituloPlanos {
+    font-size: 23px;
+  }
+
+  .paragrafoSobre,
+  .paragrafoProblema,
+  .paragrafoPlanos {
+    font-size: 14px;
+  }
+
+  .comoFunciona,
+  .paginas,
+  .planos {
+    grid-template-columns: 1fr;
+  }
+
+  .tituloComoFunciona,
+  .tituloPagina,
+  .tituloPlanos,
+  .paginas > p,
+  .paragrafoPlanos {
+    grid-column: 1;
+  }
+
+  .rodapeLogo h3 {
+    font-size: 16px;
+  }
+
+  .rodapeMenu {
+    gap: 12px;
+  }
+
+  .rodapeMenu a {
+    font-size: 12px;
+  }
+
+  .conteudoPopup {
+    padding: 25px 18px;
+  }
+
+  .conteudoPopup h2 {
+    font-size: 19px;
+  }
+
+  .botoesPopup {
+    flex-wrap: wrap;
+  }
+
+  .inicioImagens::before {
+    width: 65%;
+  }
+}
+
+@media (max-width: 320px) {
+  .tituloInicio {
+    font-size: 23px;
+  }
+
+  .paragrafoInicio {
+    font-size: 13px;
+  }
+
+  .inicioImagens img {
+    max-width: 230px;
+  }
+
+  .rodapeMenu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .botoesPopup {
+    flex-direction: column;
+  }
 }
