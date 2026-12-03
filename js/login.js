@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const btnLogin = document.querySelector('.login');
 
   // Defina aqui o e-mail e a senha que você quer usar para entrar
-  const EMAIL_CORRETO = 'admin@exemplo.com';
+  const EMAIL_CORRETO = 'missao.patinhas@gmail.com';
   const SENHA_CORRETA = '123456';
 
   // 1. Botão de mostrar/ocultar senha
