@@ -1,146 +1,192 @@
-@import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&family=Sarala:wght@400;700&display=swap');
-
-* {
-  margin:0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
+@import url("https://fonts.googleapis.com/css2?family=Patua+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&family=Sarala:wght@400;700&display=swap"); * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
 }
 
 body {
-  /* background-color: ;  */
-  display: flex;
-  justify-content: center; /* Posiciona o elemento na horinzontal*/
-  background-image: url(../assets/icons/fundodelogin.svg);
-  background-size: cover;
-  background-position: bottom center;
-  background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../assets/icons/fundodelogin.svg");
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
 }
 
-
-
-main{
-/* background-color: #ffffff; cor de fundo */
-height: 100vh;   /* altura da Viewport */
-display: flex; /* Deixa os elementos filhos um do lado do outro*/
-max-width: 1400px; /* Determina o maximo da largura */
-width: 100%;
-align-items: center;
-justify-content: space-between;  /* Faz espaçamento entre elementos*/
+main {
+    height: 100vh;
+    display: flex;
+    width: 100%;
+    max-width: 1400px;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.imagem-login img {
-  /* background-color: black; */
-  max-width: 600px;
-  width: 100%;
+.divisoria-esquerda {
+    width: 50%;
+}
+
+.divisoria-esquerda > div {
+  position: relative;
+}
+
+.divisoria-direita {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.divisoria-esquerda img:not(.patinha) {
+    max-width: 500px;
+    width: 100%;
+}
+
+.patinha {
+    position: absolute;
+}
+
+.divisoria-esquerda .patinha.laranja {
+    left: 40px;
+    top: 280px;
+
+    width: 45px;
+    transform: rotate(-20deg);
+}
+
+.divisoria-esquerda .patinha.verde {
+    left: 380px;
+    top: 130px;
+
+    width: 45px;
+    transform: rotate(-20deg);
+}
+
+form .patinha.verde {
+    right: -10px;
+    top: -15px;
+    transform: rotate(-20deg);
+    width: 45px;
 }
 
 form {
-  background-color: #ffffff;
-  padding: 45px 35px;
-  border-radius: 30px;
-  max-width: 618px;
-  width: 100%;
-  box-shadow: 0 10px 30px rgba(178, 88, 29, 0.25);
-transform: translateX(-200px);
+    background-color: rgb(255, 255, 255);
+    padding: 45px 35px;
+    border-radius: 30px;
+    max-width: 400px;
+    width: 100%;
+    box-shadow: rgba(178, 88, 29, 0.25) 0px 10px 30px;
+    position: relative;
+    margin: 0 16px;
 }
 
-
 h1 {
-  font-size: 36px;
-  font-weight: 400;
+    font-size: 36px;
+    font-weight: 400;
 }
 
 form h4 {
-  font-size: 18px;
-  font-weight: 400; /* peso da fonte grossa- fina*/
+    font-size: 18px;
+    font-weight: 400;
 }
 
 .input-box {
-  margin-bottom:20px;
+    margin-bottom: 20px;
 }
 
-.input-box div{
-border:1px solid #FFDCC9;
-border-radius: 8px;
-display: flex;
-padding: 0 8px;
-align-items: center; /* posicionar o elemnto na vertical*/
-background-color:rgba(255, 220, 201,0.45) ;
+.input-box div {
+    border: 1px solid rgb(255, 220, 201);
+    border-radius: 8px;
+    display: flex;
+    padding: 0px 8px;
+    align-items: center;
+    background-color: rgba(255, 220, 201, 0.45);
 }
 
-.input-box div input{
-  width: 100%;
-  /* background-color: blue; */
-  border: 0px;
-  padding: 8px 0;
-  margin-left: 5px;
-  background-color: transparent; 
+.input-box div input {
+    width: 100%;
+    border: 0px;
+    padding: 8px 0px;
+    margin-left: 5px;
+    background-color: transparent;
 }
 
-.input-box label{
-color: #B2581D;
-font-size: 18px;
-font-weight: 400px;
+.input-box label {
+    color: rgb(178, 88, 29);
+    font-size: 18px;
 }
 
 form h4 {
-  margin-bottom: 15px;
+    margin-bottom: 15px;
 }
 
 .login {
-  width: 100%;
-  height: 50px;
-  background-color: #D1814C;
-  border: none;
-  border-radius: 25px;
-  cursor: pointer;
-  font-size: 18px;
-  color: #ffffff;
-  font-weight: 600;
-  transition: 0.3s ease;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(209, 129, 76);
+    border-width: medium;
+    border-style: none;
+    border-color: currentcolor;
+    border-image: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    transition: 0.3s;
 }
 
 .login:hover {
-  background-color: rgba(209, 129, 76, 0.2);
-  border: 3px solid #D1814C;
-  color: #D1814C;
+    background-color: rgba(209, 129, 76, 0.2);
+    border: 3px solid rgb(209, 129, 76);
+    color: rgb(209, 129, 76);
 }
 
 .register-link {
-  text-align: center;
-  margin-top: 15px;
-  width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    width: 100%;
 }
 
-.register-link p{   /* botão de não tem conta*/
-  font-size: 16px;
+.register-link p {
+    font-size: 16px;
 }
 
-.register-link a{   /* botão de cadastro*/
-  color: #D1814C;
-  text-decoration: none;
+.register-link a {
+    color: rgb(209, 129, 76);
+    text-decoration: none;
 }
 
-.img {
-  position: absolute;
-  left: 0;
-  top: 340px;
-  width: 100px;
-  transform: translateX(40px);
+@media (max-width: 800px) {
+    .divisoria-esquerda {
+        display: none;
+    }
+
+    .divisoria-direita {
+        width: 100%;
+    }
+
+    form {
+        max-width: 600px;
+        width: 100%;
+    }
 }
 
-.img1 {
-  position: absolute;
-  right: 120px;
-  top: 60px;
-  width: 120px;
+@media (max-width: 1200px) {
+    .divisoria-direita {
+        margin: 0 12px;
+    }
 }
 
-.img2 {
-   position: absolute;
-  right: 40px;
-  top: 170px;
-  width: 100px;
-  transform: translateX(-820px);
+@media (max-width: 450px) {
+    #titulo-login {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 970px) {
+    .divisoria-esquerda .patinha {
+        display: none;
+    }
 }
