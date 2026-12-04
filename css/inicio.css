@@ -21,6 +21,26 @@ body {
   overflow-x: hidden;
 }
 
+#botaoSair {
+  background-color: var(--laranja);
+  color: var(--branco);
+  border: none;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1.2;
+  width: fit-content;
+  display: block;
+  margin: 6px auto 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#botaoSair:hover {
+  background-color: var(--verde);
+}
+
 .topo {
   position: relative;
   width: 100%;
@@ -182,18 +202,6 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
-  position: relative;
-  z-index: 1;
-}
-
-.inicioImagens::before {
-  content: '';
-  position: absolute;
-  width: 90%;
-  aspect-ratio: 1 / 1;
-  background: var(--branco);
-  border-radius: 58% 42% 55% 45% / 48% 55% 45% 52%;
-  z-index: -1;
 }
 
 .inicioImagens img {
