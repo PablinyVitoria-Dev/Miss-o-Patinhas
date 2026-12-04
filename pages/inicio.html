@@ -75,7 +75,7 @@
             </div>
 
             <div class="linksMenu">
-              <a class="linkMenu" href="inicio.html"> Início </a>
+              <a class="linkMenu" href="inicio.html">Início</a>
 
               <a
                 class="linkMenu"
@@ -122,9 +122,21 @@
             </div>
 
             <div class="botoesMenu" id="botoesLogado" hidden>
-              <a class="perfil" href="perfil.html" aria-label="Meu perfil">
-                <i class="fa-solid fa-user"></i>
-              </a>
+              <div class="perfilMenu">
+                <button
+                  type="button"
+                  class="perfil"
+                  id="botaoPerfil"
+                  aria-label="Abrir menu"
+                  aria-expanded="false"
+                >
+                  <i class="fa-solid fa-user"></i>
+                </button>
+
+                <div class="botoesMenu" id="botoesLogado">
+                  <button type="button" id="botaoSair">Sair da conta</button>
+                </div>
+              </div>
             </div>
           </nav>
         </header>
@@ -150,7 +162,8 @@
 
           <div class="inicioImagens">
             <img
-              src="/Miss-o-Patinhas/assets/icons/gato e cachorro e tals.png"
+              src="../assets/icons/Dog e cat novos MP.png
+              "
               alt="Cachorro e gato"
             />
           </div>

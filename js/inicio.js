@@ -4,7 +4,7 @@ const linkPlanos = document.getElementById('linkPlanos');
 
 const usuarioLogado = localStorage.getItem('usuarioLogado');
 
-if (usuarioLogado === 'true') {
+if (usuarioLogado) {
   botoesDeslogado.hidden = true;
   botoesLogado.hidden = false;
   linkPlanos.hidden = false;
@@ -17,7 +17,7 @@ if (usuarioLogado === 'true') {
 function verificarLogin(evento) {
   const usuarioLogado = localStorage.getItem('usuarioLogado');
 
-  if (usuarioLogado !== 'true') {
+  if (!usuarioLogado) {
     evento.preventDefault();
     popupLogin.hidden = false;
   }
@@ -58,4 +58,17 @@ linksMenu.forEach(function (link) {
     botaoMenu.setAttribute('aria-label', 'Abrir menu');
     botaoMenu.innerHTML = '<i class="fa-solid fa-bars"></i>';
   });
+});
+
+console.log(botoesDeslogado);
+console.log(botoesLogado);
+console.log(linkPlanos);
+
+console.log(localStorage.getItem('usuarioLogado'));
+
+const botaoSair = document.getElementById('botaoSair');
+
+botaoSair.addEventListener('click', function () {
+  localStorage.removeItem('usuarioLogado');
+  location.reload();
 });
