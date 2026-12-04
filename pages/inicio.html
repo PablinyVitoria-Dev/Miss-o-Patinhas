@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
@@ -7,7 +6,6 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
     <link rel="stylesheet" href="../css/inicio.css" />
-    <link rel="stylesheet" href="/Miss-o-Patinhas/css/inicio.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Início</title>
@@ -87,7 +85,7 @@
 
               <a
                 class="linkMenu"
-                href="cadastrologin.html"
+                href="cadastropet.html"
                 onclick="verificarLogin(event)"
               >
                 Cadastro
@@ -95,13 +93,13 @@
 
               <a
                 class="linkMenu"
-                href="detalhesanimal.html"
+                href="index.html"
                 onclick="verificarLogin(event)"
               >
                 Detalhes do Animal
               </a>
 
-              <a class="linkMenu" href="planos.html" id="linkPlanos" hidden>
+              <a class="linkMenu" href="divulgacao.html" id="linkPlanos" hidden>
                 Planos
               </a>
             </div>
@@ -127,15 +125,13 @@
                   type="button"
                   class="perfil"
                   id="botaoPerfil"
-                  aria-label="Abrir menu"
+                  aria-label="Perfil"
                   aria-expanded="false"
                 >
                   <i class="fa-solid fa-user"></i>
                 </button>
 
-                <div class="botoesMenu" id="botoesLogado">
-                  <button type="button" id="botaoSair">Sair da conta</button>
-                </div>
+                <button type="button" id="botaoSair">Sair da conta</button>
               </div>
             </div>
           </nav>
@@ -152,7 +148,7 @@
             </p>
 
             <a
-              href="/Miss-o-Patinhas/pages/mural.html"
+              href="mural.html"
               class="botaoMural"
               onclick="verificarLogin(event)"
             >
@@ -162,8 +158,7 @@
 
           <div class="inicioImagens">
             <img
-              src="../assets/icons/Dog e cat novos MP.png
-              "
+              src="../assets/icons/Dog e cat novos MP.png"
               alt="Cachorro e gato"
             />
           </div>
@@ -291,9 +286,9 @@
       </p>
 
       <nav class="rodapeMenu">
-        <a href="#">Início</a>
-        <a href="#">Mural</a>
-        <a href="#">Cadastro</a>
+        <a href="inicio.html">Início</a>
+        <a href="mural.html" onclick="verificarLogin(event)">Mural</a>
+        <a href="cadastropet.html" onclick="verificarLogin(event)">Cadastro</a>
         <a href="planos.html">Planos</a>
       </nav>
 
@@ -321,6 +316,6 @@
       </div>
     </div>
 
-    <script src="/Miss-o-Patinhas/js/inicio.js"></script>
+    <script src="../js/inicio.js"></script>
   </body>
 </html>
