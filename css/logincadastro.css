@@ -1,7 +1,172 @@
-/* tela de cadastro */
+@import url('https://fonts.googleapis.com/css2?family=Patua+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&family=Sarala:wght@400;700&display=swap');
 
-position: relative;
-width: 1280px;
-height: 832px;
+* {
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
 
-background: linear-gradient(90deg, #FFF8F2 0%, #FFEDE2 50%, #FFEDE2 100%);
+body {
+  /* background-color: ;  */
+  display: flex;
+  justify-content: center; /* Posiciona o elemento na horinzontal*/
+  background-image: url("../assets/icons/background\ \(1\).png");
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+}
+
+
+
+main{
+/* background-color: #ffffff; cor de fundo */
+height: 100vh;   /* altura da Viewport */
+display: flex; /* Deixa os elementos filhos um do lado do outro*/
+max-width: 1400px; /* Determina o maximo da largura */
+width: 100%;
+align-items: center;
+justify-content: space-between;  /* Faz espaçamento entre elementos*/
+}
+
+.main-img img {
+  /* background-color: black; */
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+  z-index:2;
+  left: 38px;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 45px 35px;
+  border-radius: 30px;
+  max-width: 680px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(178, 88, 29, 0.25);
+transform: translateX(-200px);
+}
+
+
+h1 {
+  font-size: 36px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  text-align: center;
+  top: -15px;
+}
+ .form-header p{
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  text-align: center;
+ }
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-box div{
+border:1px solid #FFDCC9;
+border-radius: 8px;
+display: flex;
+padding: 0 8px;
+align-items: center; /* posicionar o elemnto na vertical*/
+background-color:rgba(255, 220, 201,0.45) ;
+}
+
+.input-box div input{
+  width: 100%;
+  /* background-color: blue; */
+  border: 0px;
+  padding: 8px 0;
+  margin-left: 5px;
+  background-color: transparent; 
+}
+
+.input-box label{
+color: #B2581D;
+font-size: 18px;
+font-weight: 400px;
+}
+
+form h4 {
+  margin-bottom: 15px;
+}
+
+.login {
+  width: 100%;
+  height: 50px;
+  background-color: #D1814C;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #ffffff;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login:hover {
+  background-color: rgba(209, 129, 76, 0.2);
+  border: 3px solid #D1814C;
+  color: #D1814C;
+}
+
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+  width: 100%;
+}
+
+
+.register-link a{   /* botão de cadastro*/
+  color: #D1814C;
+  text-decoration: underline;
+  font-weight: 800;
+
+}
+
+.img {
+  position: absolute;
+  left: 0;
+  top: 340px;
+  width: 100px;
+  transform: translateX(40px);
+  z-index: 2;
+  top: 150px;
+}
+
+.img1 {
+  position: absolute;
+  right: 133px;
+  top: 60px;
+  width: 120px;
+  top: 4px;
+  z-index: 2;
+
+}
+
+.img2 {
+   position: absolute;
+  right: 40px;
+  top: 170px;
+  width: 100px;
+  transform: translateX(-820px);
+  z-index: 2;
+  top: 450px;
+  
+}
+
+.circulo{
+  position: relative;
+  width: 400px;
+  height: 380px;
+  background-color: #527D58;
+  border-radius: 50%;
+  right: 400px ;
+  z-index: 1;
+  top: 34px;
