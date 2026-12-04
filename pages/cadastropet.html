@@ -1,129 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro Animal - Missão Patinhas</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0e5">
+    <meta name="description" content="Cadastre um animal perdido ou encontrado no Missão Patinhas.">
+    <title>Cadastro de animal · Missão Patinhas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.Cadastropet.css">
+  </head>
+  <body>
+    <header class="site-header" id="topo">
+      <a class="brand" href="#topo" aria-label="Missão Patinhas, início">
+        <svg class="brand-mark" viewBox="0 0 64 70" aria-hidden="true">
+          <g fill="currentColor">
+            <ellipse cx="14" cy="16" rx="8" ry="11" transform="rotate(-28 14 16)" />
+            <ellipse cx="29" cy="8" rx="8" ry="11" />
+            <ellipse cx="45" cy="12" rx="8" ry="11" transform="rotate(20 45 12)" />
+            <ellipse cx="56" cy="25" rx="7" ry="10" transform="rotate(34 56 25)" />
+            <path d="M11 37c0-12 10-19 21-19s21 8 21 20c0 11-9 23-21 29C20 59 11 48 11 37z" />
+          </g>
+          <path d="M33 31c-7-9-18 1-8 10l9 8 9-8c10-9-1-19-10-10z" fill="#fff" />
+          <path d="M33 49c4 6 0 10-7 13" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3" />
+        </svg>
+        <span>Missão Patinhas</span>
+      </a>
 
-    <!-- CABEÇALHO (Mesmo padrão da Home) -->
-    <header class="header">
-        <div class="container nav-container">
-            <a href="index.html" class="logo" style="text-decoration: none;"> Missão Patinhas</a>
-            <nav class="menu">
-                <a href="index.html">Início</a>
-                <a href="index.html#adocao">Adoção</a>
-                <a href="cadastro-animal.html" class="btn-nav">Cadastrar Pet</a>
-            </nav>
-        </div>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="inicio.html">Início</a>
+        <a href="mural.html">Mural</a>
+        <a class="active" href="#formulario" aria-current="page">Cadastro</a>
+        <a href="cadastropet.html">Detalhes do Animal</a>
+        <a href="#formulario">Planos</a>
+      </nav>
+
+      <div class="account-links">
+        <a class="outline-button" href="login.html">Login</a>
+        <a class="outline-button" href="#">Cadastre-se</a>
+      </div>
     </header>
 
-    <!-- ÁREA DO FORMULÁRIO -->
-    <main class="form-section">
-        <div class="container">
-            <div class="form-card">
-                <div class="form-header">
-                    <h2>Cadastrar Novo Pet</h2>
-                    <p>Preencha as informações abaixo para disponibilizar um animalzinho para adoção.</p>
-                </div>
+    <main class="page-content" id="formulario">
+      <div class="page-heading">
+        <h1>Cadastro</h1>
+        <p>Publique um animal perdido ou encontrado e ajude a reunir mais histórias felizes.</p>
+      </div>
 
-                <form action="#" method="POST" enctype="multipart/form-data">
-                    
-                    <!-- LINHA 1: Nome e Espécie -->
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="nome">Nome do Pet *</label>
-                            <input type="text" id="nome" name="nome" placeholder="Ex: Thor, Mel..." required>
-                        </div>
+      <form class="animal-form" id="animal-form">
+        <section class="photo-section" aria-labelledby="photo-title">
+          <h2 id="photo-title">Foto do animal</h2>
+          <label class="upload-card" for="photo">
+            <span class="camera-icon" aria-hidden="true">▣</span>
+            <span class="upload-copy">Clique para adicionar uma foto do animal</span>
+            <span class="upload-hint">JPG ou PNG<br>Máx. 5 MB</span>
+            <img class="photo-preview" id="photo-preview" alt="Prévia da foto escolhida" hidden>
+            <input id="photo" name="photo" type="file" accept="image/jpeg,image/png">
+          </label>
+          <p class="field-error" id="photo-error" role="alert"></p>
+        </section>
 
-                        <div class="form-group">
-                            <label for="especie">Espécie *</label>
-                            <select id="especie" name="especie" required>
-                                <option value="">Selecione...</option>
-                                <option value="cachorro">Cachorro</option>
-                                <option value="gato">Gato</option>
-                                <option value="outro">Outro</option>
-                            </select>
-                        </div>
-                    </div>
+        <div class="form-fields">
+          <div class="field field-name">
+            <label for="name">Nome do animal</label>
+            <input id="name" name="name" type="text" placeholder="Ex: Thor" maxlength="60" required>
+          </div>
 
-                    <!-- LINHA 2: Idade, Porte e Sexo -->
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="idade">Idade Aproximada *</label>
-                            <input type="text" id="idade" name="idade" placeholder="Ex: 6 meses, 2 anos..." required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="porte">Porte *</label>
-                            <select id="porte" name="porte" required>
-                                <option value="">Selecione...</option>
-                                <option value="pequeno">Pequeno</option>
-                                <option value="medio">Médio</option>
-                                <option value="grande">Grande</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="sexo">Sexo *</label>
-                            <select id="sexo" name="sexo" required>
-                                <option value="">Selecione...</option>
-                                <option value="macho">Macho</option>
-                                <option value="femea">Fêmea</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <!-- CHECKBOXES DE SAÚDE -->
-                    <div class="form-group">
-                        <label>Cuidados Veterinários</label>
-                        <div class="checkbox-group">
-                            <label class="checkbox-item">
-                                <input type="checkbox" name="castrado" value="sim"> Castrado
-                            </label>
-                            <label class="checkbox-item">
-                                <input type="checkbox" name="vacinado" value="sim"> Vacinado
-                            </label>
-                            <label class="checkbox-item">
-                                <input type="checkbox" name="vermifugado" value="sim"> Vermifugado
-                            </label>
-                        </div>
-                    </div>
-
-                    <!-- UPLOAD DE FOTO -->
-                    <div class="form-group">
-                        <label for="foto">Foto do Pet *</label>
-                        <input type="file" id="foto" name="foto" accept="image/*" class="file-input" required>
-                    </div>
-
-                    <!-- DESCRIÇÃO / HISTÓRIA -->
-                    <div class="form-group">
-                        <label for="descricao">História e Temperamento *</label>
-                        <textarea id="descricao" name="descricao" rows="4" placeholder="Conte um pouco sobre a personalidade do pet, se se dá bem com crianças ou outros animais..." required></textarea>
-                    </div>
-
-                    <!-- BOTÕES -->
-                    <div class="form-actions">
-                        <a href="index.html" class="btn-secondary">Cancelar</a>
-                        <button type="submit" class="btn-primary">Salvar Cadastro</button>
-                    </div>
-
-                </form>
+          <div class="field-row">
+            <div class="field">
+              <label for="status">Situação</label>
+              <select id="status" name="status" required>
+                <option value="Perdido">Perdido</option>
+                <option value="Encontrado">Encontrado</option>
+              </select>
             </div>
+            <div class="field">
+              <label for="species">Espécie</label>
+              <select id="species" name="species" required>
+                <option value="Cachorro">Cachorro</option>
+                <option value="Gato">Gato</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="characteristics">Características</label>
+            <textarea id="characteristics" name="characteristics" placeholder="Descreva a cor da pelagem, o porte e sinais particulares..." maxlength="500" rows="3"></textarea>
+          </div>
         </div>
+
+        <div class="location-fields">
+          <div class="field">
+            <label for="region">Região onde foi visto</label>
+            <div class="input-with-icon">
+              <span aria-hidden="true">⌖</span>
+              <input id="region" name="region" type="text" placeholder="Ex: São Paulo - SP" maxlength="100" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="date">Data</label>
+            <input id="date" name="date" type="date" required>
+          </div>
+          <div class="field">
+            <label for="phone">Contato</label>
+            <div class="input-with-icon">
+              <span aria-hidden="true">☎</span>
+              <input id="phone" name="phone" type="tel" placeholder="Ex: (11) 98765-4321" maxlength="20" required>
+            </div>
+          </div>
+          <div class="submit-area">
+            <button class="submit-button" type="submit"><span aria-hidden="true">➤</span> Publicar animal</button>
+          </div>
+        </div>
+      </form>
     </main>
 
-    <!-- RODAPÉ -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Missão Patinhas. Todos os direitos reservados.</p>
-        </div>
+    <footer class="site-footer">
+      <a class="footer-brand" href="#topo">
+        <span class="footer-paw" aria-hidden="true">♥</span>
+        <span>Missão<br>Patinhas</span>
+      </a>
+      <strong>Juntos pelos animais!</strong>
+      <nav aria-label="Links do rodapé">
+        <a href="#topo">Início</a>
+        <a href="#formulario">Mural</a>
+        <a href="#formulario">Cadastro</a>
+      </nav>
+      <span class="social-mark" aria-label="Instagram">◎</span>
+      <p class="copyright">© 2026 Missão Patinhas. Todos os direitos reservados.</p>
     </footer>
 
-    <script src="../js/Cadastropet.js"></script>
-</body>
-
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script>
+      window.PATINHAS_SEED = { "animals": [] };
+    </script>
+    <script src="/js/Cadastropet.js"></script>
+  </body>
 </html>

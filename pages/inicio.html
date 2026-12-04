@@ -6,6 +6,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
+    <link rel="stylesheet" href="../css/inicio.css" />
     <link rel="stylesheet" href="/Miss-o-Patinhas/css/inicio.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
@@ -67,22 +68,63 @@
           <nav class="menu">
             <div class="logo">
               <img
-                src="/Miss-o-Patinhas/assets/icons/logo patinhas sem fundo.png"
+                src="../assets/icons/logo patinhas sem fundo.png"
                 alt="Logo do site"
               />
               <h2 class="nomeLogo">Missão patinhas</h2>
             </div>
 
             <div class="linksMenu">
-              <a class="linkMenu" href="#">Início</a>
-              <a class="linkMenu" href="#">Mural</a>
-              <a class="linkMenu" href="#">Cadastro</a>
-              <a class="linkMenu" href="#">Detalhes do Animal</a>
+              <a class="linkMenu" href="inicio.html"> Início </a>
+
+              <a
+                class="linkMenu"
+                href="mural.html"
+                onclick="verificarLogin(event)"
+              >
+                Mural
+              </a>
+
+              <a
+                class="linkMenu"
+                href="cadastrologin.html"
+                onclick="verificarLogin(event)"
+              >
+                Cadastro
+              </a>
+
+              <a
+                class="linkMenu"
+                href="detalhesanimal.html"
+                onclick="verificarLogin(event)"
+              >
+                Detalhes do Animal
+              </a>
+
+              <a class="linkMenu" href="planos.html" id="linkPlanos" hidden>
+                Planos
+              </a>
             </div>
 
-            <div class="botoesMenu">
+            <button
+              type="button"
+              class="botaoMenu"
+              id="botaoMenu"
+              aria-label="Abrir menu"
+              aria-expanded="false"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="botoesMenu" id="botoesDeslogado">
               <a class="login" href="login.html">Login</a>
               <a class="cadastro" href="cadastrologin.html">Cadastre-se</a>
+            </div>
+
+            <div class="botoesMenu" id="botoesLogado" hidden>
+              <a class="perfil" href="perfil.html" aria-label="Meu perfil">
+                <i class="fa-solid fa-user"></i>
+              </a>
             </div>
           </nav>
         </header>
@@ -97,7 +139,13 @@
               com suas famílias.
             </p>
 
-            <a href="mural.html" class="botaoMural">Conheça o Mural</a>
+            <a
+              href="/Miss-o-Patinhas/pages/mural.html"
+              class="botaoMural"
+              onclick="verificarLogin(event)"
+            >
+              Conheça o Mural
+            </a>
           </div>
 
           <div class="inicioImagens">
@@ -213,12 +261,13 @@
     <footer class="rodape">
       <img
         class="fundoRodape"
-        src="/Miss-o-Patinhas/assets/icons/footer.png"
+        src="../assets/icons/footer.png"
         alt="Fundo com gradiente"
       />
+
       <div class="rodapeLogo">
         <img
-          src="/Miss-o-Patinhas/assets/icons/logo patinhas sem fundo.png"
+          src="../assets/icons/logo patinhas sem fundo.png"
           alt="Logo do Missão Patinhas"
         />
         <h3>Missão Patinhas</h3>
@@ -245,5 +294,20 @@
         © 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
+
+    <div class="popupLogin" id="popupLogin" hidden>
+      <div class="conteudoPopup">
+        <h2>Você precisa fazer login!</h2>
+
+        <p>Entre na sua conta para acessar essa funcionalidade.</p>
+
+        <div class="botoesPopup">
+          <a href="login.html">Fazer login</a>
+          <button type="button" id="fecharPopup">Agora não</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="/Miss-o-Patinhas/js/inicio.js"></script>
   </body>
 </html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detalhes do Animal | Missão Patinhas</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap">
+    <link rel="stylesheet" href="./style.css">
+    <scrip src="./detalhes.js" defer></scrip>
+  </head>
+  <body>
+    <header class="cabecalho"> 
+      <div class="marca">
+        <img src="./logo-pata-transparente.png" alt="">
+        <strong>Missão Patinhas</strong>
+      </div>
+
+      <nav class="menu-cabecalho" aria-label="Menu principal">
+        <span>Início</span>
+        <span>Mural</span>
+        <span>Cadastro</span>
+        <span class="pagina-ativa" aria-current="page">Detalhes do Animal</span>
+      </nav>
+      <img class="patinha-cabecalho" src="./patinha-logo.png" alt="" width="64" height="64">
+    </header>
+
+    <main>
+      <a class="voltar-mural" href="../mural.html">
+        <span aria-hidden="true">⟵</span> Voltar para o mural
+      </a>
+      <article class="ficha-thor">
+        <img src="./image_thor.jpg" alt="Thor sentado na grama">
+
+        <div class="informacoes-animal">
+          <p class="status-animal" id="situacao-animal">PERDIDO</p>
+          <h1 id="nome-animal">Thor</h1>
+          <p>Cachorro caramelo, muito dócil e brincalhão. Sente falta da família</p>
+          <p class="linha-detalhe">
+            <img src="./patinha-laranja.png" alt="">
+            <span>
+              <strong>Espécie:</strong>
+              <span id="especie-animal">vira-lata</span>
+            </span>
+          </p>
+
+          <p class="linha-detalhe">
+            <img src="./etiqueta-laranja.png" alt="">
+            <span>
+              <strong>Características:</strong>
+              <span id="caracteristicas-animal">Porte médio, pelagem caramelo com peito branco, usa coleira preta.
+              </span>
+            </span>
+          </p>
+
+          <p class="linha-detalhe">
+            <img src="./mapa-laranja.png" alt="">
+            <span>
+              <strong>Região:</strong> <span id="regiao-animal">São Paulo - SP</span>
+              <br>
+              <span id="local-animal">Visto pela última vez no bairro Vila Madalena.</span>
+            </span>
+          </P>
+
+          <p class="linha-detalhe">
+            <img src="./calendario-laranja.png" alt="">
+            <span>
+          <strong>Data:</strong> 
+          <span id="data-animal">12 de Abril de 2026</span></span>
+          </p>
+
+          <button type="button" class="botao-contato">Entrar em contato</button>
+        </div>
+      </article>
+            </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="rodape">
+      <div class="conteudo-rodape">
+        <div class="apresentacao-rodape">
+          <div class="marca">
+            <img src="./logo-pata-transparente.png" alt="">
+            <strong>Missão<br>Patinhas</strong>
+          </div>
+          <p>Juntos pelos animais!</p>
+        </div>
+
+        <nav aria-label="Menu do rodapé">
+          <a href="inicio.html">Início</a>
+          <a href="mural.html">Mural</a>
+          <a href="cadastro.html">Cadastro</a>
+        </nav>
+
+        <div class="social-rodape">
+          <img src="./icone-instagram.png" alt="Instagram" width="65" height="70">
+        </div>
+      </div>
+
+      <p class="direitos-rodape">
+         © 2026 Missão Patinhas. Todos os direitos reservados.
+      </p>
+    </footer>
+  </body>
+</html>
