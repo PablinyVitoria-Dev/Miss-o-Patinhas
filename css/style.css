@@ -120,7 +120,7 @@ header nav {
   box-sizing: border-box;
   height: 240px;
   padding: 120px 6% 16px;
-  background-image: url('./rodape-ondulado.png.png');
+  background-image: url('/assets/icons/rodape-ondulado.png.png');
   background-repeat: no-repeat;
   background-size: 100% 100%;
   color: white;
