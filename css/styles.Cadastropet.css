@@ -380,60 +380,104 @@ a {
 }
 
 /* 5. Rodapé */
-.site-footer {
-  position: relative;
-  display: grid;
-  min-height: 146px;
-  grid-template-columns: auto 1fr auto auto;
-  align-items: center;
-  gap: 30px;
-  padding: 28px max(5vw, 24px) 42px;
-  background: linear-gradient(105deg, #df8c4b, #557b58);
-  color: var(--white);
-}
-
-.footer-brand {
-  padding-right: 20px;
-  border-right: 2px solid #25714d;
-  color: var(--white);
-  font-size: 18px;
-  line-height: 1.35;
-}
-
-.footer-paw {
-  display: grid;
-  width: 44px;
-  height: 44px;
-  place-items: center;
-  border: 8px dotted var(--white);
-  border-radius: 50%;
-  font-size: 20px;
-}
-
-.site-footer nav {
+.footer {
+  background-image: url("../assets/icons/footer.png");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%;
+  min-height: 220px;
+  padding: 60px 15px 20px;
   display: flex;
-  gap: 20px;
-  font-weight: 500;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: auto;
 }
 
-.social-mark {
-  display: grid;
-  width: 46px;
-  height: 46px;
-  place-items: center;
-  border-left: 2px solid #f4b270;
-  color: #f4b270;
-  font-size: 38px;
+.footerTopo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
 }
 
-.copyright {
-  position: absolute;
-  right: 12px;
-  bottom: 10px;
-  left: 12px;
+.footerTopo .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  padding-right: 40px;
+  transform: translateX(20px);
+}
+
+.footerTopo .logo img {
+  width: 120px;
+  height: 120px;
+}
+
+.tituloFooter {
+  font-size: 35px;
+  color: white;
+  line-height: 1.2;
+}
+
+.separador {
+  width: 3px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.separadorVerde {
+  background-color: #1F5931;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.separadorLaranja {
+  background-color: #ff8e47;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.sloganFooter {
+  color: white;
+  font-size: 16px;
+}
+
+.menuFooter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menuFooter a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.menuFooter a:hover {
+  color: #dcebdc;
+  text-decoration: underline;
+}
+
+.footerTopo > a {
+  color: #e9a05e;
+  text-decoration: none;
+  font-size: 28px;
+  transition: 0.3s;
   margin: 0;
-  font-size: 12px;
+}
+
+.footerTopo > a:hover {
+  transform: scale(1.15);
+}
+
+.copyFooter {
   text-align: center;
+  color: white;
+  font-size: 14px;
 }
 
 /* 6. Mensagem de confirmação */
@@ -544,23 +588,6 @@ a {
 
   .submit-button {
     width: 100%;
-  }
-
-  .site-footer {
-    grid-template-columns: 1fr auto;
-    gap: 18px;
-    padding: 26px 20px 52px;
-  }
-
-  .site-footer > strong {
-    grid-column: 1 / -1;
-    grid-row: 2;
-  }
-
-  .site-footer nav {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    flex-wrap: wrap;
   }
 
   .social-mark {

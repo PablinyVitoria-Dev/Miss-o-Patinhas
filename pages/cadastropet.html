@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#fff0e5">
@@ -117,22 +118,35 @@
       </form>
     </main>
 
-    <footer class="site-footer">
-      <a class="footer-brand" href="#topo">
-        <span class="footer-paw" aria-hidden="true">♥</span>
-        <span>Missão<br>Patinhas</span>
-      </a>
-      <strong>Juntos pelos animais!</strong>
-      <nav aria-label="Links do rodapé">
-        <a href="#topo">Início</a>
-        <a href="#formulario">Mural</a>
-        <a href="#formulario">Cadastro</a>
-      </nav>
-      <span class="social-mark" aria-label="Instagram">◎</span>
-      <p class="copyright">© 2026 Missão Patinhas. Todos os direitos reservados.</p>
-    </footer>
+    <footer class="footer">
+      <div class="footerTopo">
+        <div class="logo">
+          <img
+            src="/assets/icons/logo patinhas sem fundo.png"
+            alt="Logo Missão Patinhas"
+          />
+          <h2 class="tituloFooter">Missão <br />Patinhas</h2>
+        </div>
 
-    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+        <span class="separador separadorVerde"></span>
+
+        <p class="sloganFooter">Juntos pelos animais!</p>
+        <nav class="menuFooter">
+          <a href="./inicio.html">Início</a>
+          <a href="./mural.html">Mural</a>
+          <a href="./cadastropet.html">Cadastro</a>
+        </nav>
+
+        <span class="separador separadorLaranja"></span>
+
+        <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+          <i class="fa-brands fa-instagram" style="font-size: 48px"></i>
+        </a>
+      </div>
+      <p class="copyFooter">
+        &copy; 2026 Missão Patinhas. Todos os direitos reservados.
+      </p>
+    </footer>
     <script>
       window.PATINHAS_SEED = { "animals": [] };
     </script>
