@@ -5,7 +5,7 @@
 }
 
 .ficha-thor > img {
-  width: 375px;
+  width: 320px;
   height: auto;
   border-radius: 24px;
 }
@@ -21,7 +21,9 @@
   font-size: 20px;
   font-weight: 700;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
 }
 
 .botao-contato:hover {
@@ -59,7 +61,7 @@ main {
 }
 
 .informacoes-animal h1 {
-  font-size: 56px;
+  font-size: 48px;
   font-family: 'Poppins', Arial, Helvetica, sans-serif;
   font-weight: 800;
   margin: 16px 0 4px;
@@ -67,7 +69,7 @@ main {
 
 .informacoes-animal {
   flex: 1;
-  font-size: 23px;
+  font-size: 19px;
   line-height: 1.4;
 }
 
@@ -120,7 +122,7 @@ header nav {
   box-sizing: border-box;
   height: 240px;
   padding: 120px 6% 16px;
-  background-image: url('./rodape-ondulado.png.png');
+  background-image: url('../assets/icons/footer.png');
   background-repeat: no-repeat;
   background-size: 100% 100%;
   color: white;
@@ -201,7 +203,7 @@ header > img.patinha-cabecalho {
   grid-template-columns: 44px minmax(0, 1fr);
   align-items: center;
   gap: 12px;
-  margin: 12px 0;
+  margin: 8px 0;
 }
 
 .linha-detalhe > img {
@@ -243,9 +245,9 @@ header > img.patinha-cabecalho {
   gap: 20px;
 }
 
-  .rodape .apresentacao-rodape p {
-    margin: 0;
-    font-weight: 700;
+.rodape .apresentacao-rodape p {
+  margin: 0;
+  font-weight: 700;
 }
 
 .rodape .apresentacao-rodape .marca,
@@ -282,10 +284,180 @@ header > img.patinha-cabecalho {
 
 main {
   margin-block: 8px 0;
-  padding-block: 4px 0;
+  padding-block: 4px 40px;
 }
 
 .ficha-thor {
   margin-top: 12px;
 }
 
+.botoesMenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.iconePerfil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid #aaa;
+  border-radius: 50%;
+  background-color: #eeeeee;
+  color: var(--verde-escuro);
+  font-size: 20px;
+}
+
+#botaoSair {
+  background-color: var(--laranja);
+  color: var(--branco);
+  border: none;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-family: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#botaoSair:hover {
+  background-color: var(--verde);
+}
+
+.botoesMenu[hidden] {
+  display: none !important;
+}
+
+header.cabecalho {
+  display: block;
+}
+
+.cabecalho > .menu {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cabecalho .logo,
+.cabecalho .linksMenu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cabecalho .logo img {
+  width: 48px;
+  height: auto;
+}
+
+.cabecalho .nomeLogo {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cabecalho .linksMenu {
+  flex-wrap: wrap;
+}
+
+.cabecalho .linkMenu {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cabecalho .linkMenu:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 761px) {
+  .cabecalho > .menu {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .cabecalho .botoesMenu {
+    justify-self: end;
+  }
+
+  .cabecalho .botaoMenu {
+    display: none;
+  }
+}
+
+header.cabecalho {
+  background-color: #fff0e3;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+
+.cabecalho .linksMenu {
+  gap: 24px;
+}
+
+.cabecalho .linkMenu {
+  color: #49433d;
+  font-weight: 500;
+}
+
+.cabecalho .linkMenu[aria-current='page'] {
+  color: #24563d;
+  font-weight: 700;
+}
+
+.cabecalho .iconePerfil {
+  width: 42px;
+  height: 42px;
+  border: 2px solid #24563d;
+  background-color: transparent;
+  color: #24563d;
+  display: grid;
+  place-items: center;
+  line-height: 1;
+}
+
+.cabecalho #botaoSair {
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #d98b52;
+  color: white;
+  font-weight: 500;
+}
+
+.cabecalho #botaoSair:hover {
+  background-color: #24563d;
+}
+
+.cabecalho .conta-cabecalho {
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.cabecalho .iconePerfil {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 46px;
+  height: 46px;
+  border: 2px solid #92988d;
+  border-radius: 50%;
+  background-color: #e8e9e2;
+  color: #24563d;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.cabecalho #botaoSair {
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #dc8c50;
+  color: #fff;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+  cursor: pointer;
+}

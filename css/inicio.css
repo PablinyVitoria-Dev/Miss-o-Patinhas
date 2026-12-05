@@ -21,9 +21,35 @@ body {
   overflow-x: hidden;
 }
 
+.perfilMenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.perfil {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid var(--verde, #1e5631);
+  background-color: transparent;
+  color: var(--verde, #1e5631);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.perfil:hover {
+  background-color: var(--verde, #1e5631);
+  color: var(--branco, #ffffff);
+}
+
 #botaoSair {
-  background-color: var(--laranja);
-  color: var(--branco);
+  background-color: var(--laranja, #d98b52);
+  color: var(--branco, #ffffff);
   border: none;
   border-radius: 999px;
   padding: 4px 10px;
@@ -38,7 +64,7 @@ body {
 }
 
 #botaoSair:hover {
-  background-color: var(--verde);
+  background-color: var(--verde, #1e5631);
 }
 
 .topo {

@@ -4,16 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/css/divulgacao.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <title>Divulgação</title>
   </head>
   <body>
     <header class="header">
       <div class="logo">
-        <img src="/assets/icons/logo patinhas sem fundo.png" alt="Logo Missão Patinhas"/>
+        <img
+          src="/assets/icons/logo patinhas sem fundo.png"
+          alt="Logo Missão Patinhas"
+        />
         <h2 class="tituloHeader">Missão Patinhas</h2>
       </div>
 
@@ -45,7 +54,7 @@
             <span class="complemento">por anúncio</span>
           </div>
 
-          <hr class="divisor"/>
+          <hr class="divisor" />
 
           <ul class="beneficios">
             <li>Publicação no mural</li>
@@ -72,12 +81,68 @@
           <button type="button" class="btnPlano">Escolher Premium</button>
         </section>
       </div>
+
+      <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          const navMenu = document.querySelector('header.header .menu');
+          const botoesHeader = document.querySelector(
+            'header.header .botoesHeader',
+          );
+          const estaLogado = localStorage.getItem('usuarioLogado');
+          const linkPlanos = navMenu
+            ? navMenu.querySelector('a[href="divulgacao.html"], #linkPlanos')
+            : null;
+
+          if (estaLogado) {
+            if (linkPlanos) {
+              linkPlanos.id = 'linkPlanos';
+              linkPlanos.style.display = '';
+            } else if (navMenu) {
+              const novoLink = document.createElement('a');
+              novoLink.href = 'divulgacao.html';
+              novoLink.id = 'linkPlanos';
+              novoLink.textContent = 'Planos';
+              navMenu.appendChild(novoLink);
+            }
+
+            if (botoesHeader) {
+              botoesHeader.innerHTML = `
+              <div class="perfilMenu">
+                <button
+                  type="button"
+                  class="perfil"
+                  id="botaoPerfil"
+                  aria-label="Perfil"
+                >
+                  <i class="fa-solid fa-user"></i>
+                </button>
+                <button type="button" id="botaoSair">Sair da conta</button>
+              </div>
+            `;
+
+              const botaoSair = document.getElementById('botaoSair');
+              if (botaoSair) {
+                botaoSair.addEventListener('click', () => {
+                  localStorage.removeItem('usuarioLogado');
+                  window.location.href = './inicio.html';
+                });
+              }
+            }
+          } else if (linkPlanos) {
+            linkPlanos.style.display = 'none';
+          }
+        });
+      </script>
     </main>
+
     <footer class="footer">
       <div class="footerTopo">
         <div class="logo">
-          <img src="/assets/icons/logo patinhas sem fundo.png" alt="Logo Missão Patinhas"/>
-          <h2 class="tituloFooter"> Missão <br>Patinhas</h2>
+          <img
+            src="/assets/icons/logo patinhas sem fundo.png"
+            alt="Logo Missão Patinhas"
+          />
+          <h2 class="tituloFooter">Missão <br />Patinhas</h2>
         </div>
 
         <span class="separador separadorVerde"></span>
@@ -95,7 +160,9 @@
           <i class="fa-brands fa-instagram" style="font-size: 80px"></i>
         </a>
       </div>
-      <p class="copyFooter">&copy; 2026 Missão Patinhas. Todos os direitos reservados.</p>
+      <p class="copyFooter">
+        &copy; 2026 Missão Patinhas. Todos os direitos reservados.
+      </p>
     </footer>
   </body>
 </html>

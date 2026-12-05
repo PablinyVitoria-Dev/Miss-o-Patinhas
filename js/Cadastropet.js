@@ -37,14 +37,20 @@
       reader.onerror = () => reject(new Error('Não foi possível ler a foto.'));
       reader.onload = () => {
         const image = new Image();
-        image.onerror = () => reject(new Error('O arquivo não é uma imagem válida.'));
+        image.onerror = () =>
+          reject(new Error('O arquivo não é uma imagem válida.'));
         image.onload = () => {
           const maxDimension = 1200;
-          const scale = Math.min(1, maxDimension / Math.max(image.width, image.height));
+          const scale = Math.min(
+            1,
+            maxDimension / Math.max(image.width, image.height),
+          );
           const canvas = document.createElement('canvas');
           canvas.width = Math.round(image.width * scale);
           canvas.height = Math.round(image.height * scale);
-          canvas.getContext('2d').drawImage(image, 0, 0, canvas.width, canvas.height);
+          canvas
+            .getContext('2d')
+            .drawImage(image, 0, 0, canvas.width, canvas.height);
           resolve(canvas.toDataURL('image/jpeg', 0.78));
         };
         image.src = reader.result;
@@ -75,7 +81,8 @@
       photoPreview.src = compressedPhoto;
       photoPreview.hidden = false;
       uploadCard.classList.add('has-photo');
-      uploadCard.querySelector('.upload-copy').textContent = 'Foto pronta para publicação';
+      uploadCard.querySelector('.upload-copy').textContent =
+        'Foto pronta para publicação';
     } catch (error) {
       photoError.textContent = error.message;
     }
@@ -110,10 +117,91 @@
     photoPreview.removeAttribute('src');
     photoPreview.hidden = true;
     uploadCard.classList.remove('has-photo');
-    uploadCard.querySelector('.upload-copy').textContent = 'Clique para adicionar uma foto do animal';
+    uploadCard.querySelector('.upload-copy').textContent =
+      'Clique para adicionar uma foto do animal';
     showToast('Animal cadastrado neste dispositivo.');
   }
 
   photoInput.addEventListener('change', handlePhotoChange);
   form.addEventListener('submit', handleSubmit);
 })();
+
+document.addEventListener('DOMContentLoaded', () => {
+  const navMenu = document.querySelector('header.site-header .main-nav');
+  const accountLinks = document.querySelector(
+    'header.site-header .account-links',
+  );
+  const estaLogado = localStorage.getItem('usuarioLogado');
+
+  // Localiza o link "Planos" já existente no HTML do Cadastro
+  const linkPlanos = navMenu
+    ? Array.from(navMenu.querySelectorAll('a')).find(
+        (link) => link.textContent.trim() === 'Planos',
+      )
+    : null;
+
+  if (estaLogado) {
+    if (linkPlanos) {
+      linkPlanos.style.display = '';
+      linkPlanos.href = './divulgacao.html';
+    } else if (navMenu) {
+      const novoLinkPlanos = document.createElement('a');
+      novoLinkPlanos.href = './divulgacao.html';
+      novoLinkPlanos.id = 'linkPlanos';
+      novoLinkPlanos.textContent = 'Planos';
+      navMenu.appendChild(novoLinkPlanos);
+    }
+
+    if (accountLinks) {
+      accountLinks.innerHTML = `
+        <div class="perfilMenu">
+          <button
+            type="button"
+            class="perfil"
+            id="botaoPerfil"
+            aria-label="Perfil"
+          >
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <button type="button" id="botaoSair">Sair da conta</button>
+        </div>
+      `;
+
+      const botaoSair = document.getElementById('botaoSair');
+      if (botaoSair) {
+        botaoSair.addEventListener('click', () => {
+          localStorage.removeItem('usuarioLogado');
+          window.location.href = './inicio.html';
+        });
+      }
+    }
+  } else if (linkPlanos) {
+    linkPlanos.style.display = 'none';
+  }
+});
+
+if (accountLinks) {
+  accountLinks.innerHTML = `
+    <div class="perfilMenu">
+      <button
+        type="button"
+        class="perfil"
+        id="botaoPerfil"
+        aria-label="Perfil"
+      >
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 1.67-10 5v2h20v-2c0-3.33-6.67-5-10-5z" />
+        </svg>
+      </button>
+      <button type="button" id="botaoSair">Sair da conta</button>
+    </div>
+  `;
+
+  const botaoSair = document.getElementById('botaoSair');
+  if (botaoSair) {
+    botaoSair.addEventListener('click', () => {
+      localStorage.removeItem('usuarioLogado');
+      window.location.href = './inicio.html';
+    });
+  }
+}
