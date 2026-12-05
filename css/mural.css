@@ -92,11 +92,11 @@ main {
 .btnLogin,
 .btnCadastro {
   text-decoration: none;
-  color: #315f43;
+  color: #467b57;
   font-size: 14px;
   font-weight: 600;
   padding: 9px 20px;
-  border: 1px solid #467b57;
+  border: 1px solid #1F5931;
   border-radius: 25px;
   transition: 0.3s;
 }
@@ -131,7 +131,7 @@ main {
 .footerTopo .logo {
   position: relative;
   padding-right: 40px;
-  transform: translateX(100px);
+  transform: translateX(20px);
 }
 
 .footerTopo .logo img {
@@ -152,11 +152,15 @@ main {
 }
 
 .separadorVerde {
-  background-color: #467b57;
+  background-color: #1F5931;
+  margin-left: 30px;
+  margin-right: 30px;
 }
 
 .separadorLaranja {
-  background-color: #e9a05e;
+  background-color: #ff8e47;
+  margin-left: 30px;
+  margin-right: 30px;
 }
 
 .sloganFooter {
@@ -218,20 +222,19 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 1200px;
   margin-bottom: 40px;
+}
+
+.imgMapaUm, .imgMapaDois {
+  width: 45%;
+  max-width: 220px;
 }
 
 .imgMapa img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-}
-
-.imgMapaUm,
-.imgMapaDois {
-  width: 45%;
-  max-width: 240px;
 }
 
 #filtros {
@@ -270,7 +273,7 @@ main {
   gap: 12px;
   position: relative;
   overflow: hidden;
-  background-color: #FF8E47B2;
+  background-color: #ff8e47;
   border: 2px dashed #c9b89e;
   border-radius: 10px;
   cursor: pointer;
@@ -324,17 +327,16 @@ main {
   margin: 20px auto 40px;
 }
 
-.btnPagina,
-.numeroPagina {
+.btnPagina, .numeroPagina {
   width: 38px;
   height: 38px;
   display: flex;
   justify-content: center;
   align-items: center;
-  border: 1px solid #467b57;
+  border: 1px solid #1F5931;
   border-radius: 10px;
   background-color: #fff3e8;
-  color: #315f43;
+  color: #1F5931;
   font-family: 'Poppins', sans-serif;
   font-size: 14px;
   font-weight: 500;
@@ -343,12 +345,12 @@ main {
 }
 
 .numeroPagina.atual {
-  background-color: #467b57;
+  background-color: #1F5931;
   color: white;
 }
 
 .btnPagina:hover, .numeroPagina:hover {
-  background-color: #467b57;
+  background-color: #1F5931;
   color: white;
   transform: translateY(-2px);
 }
@@ -364,7 +366,7 @@ main {
 }
 
 .regiao:hover, .situacao:hover, .especies:hover {
-  border-color: #467b57;
+  border-color: #1F5931;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.10);
   transform: translateY(-3px);
 }
@@ -498,6 +500,83 @@ main {
     font-size: 11px;
     margin-top: 20px;
     text-align: center;
+  }
+
+  .imgMapa {
+    width: 100%;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+
+  .imgMapaUm,
+  .imgMapaDois {
+    width: 48%;
+    max-width: none;
+  }
+
+  .imgMapa img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+  #filtros {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  .regiao, .situacao, .especies {
+    width: 100%;
+    padding: 12px 15px;
+  }
+
+  .subtituloFiltros {
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+
+  .regiao p, .situacao p, .especies p {
+    font-size: 12px;
+  }
+
+  .mural {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+  }
+
+  .enviarFoto {
+    width: 100%;
+    min-height: 280px;
+    padding: 25px 15px;
+  }
+
+  .iconeCamera {
+    width: 38px;
+    height: 38px;
+  }
+
+  .enviarFoto p {
+    font-size: 13px;
+  }
+
+  .enviarFoto small {
+    font-size: 11px;
+  }
+
+  .paginas {
+    gap: 7px;
+    margin: 20px auto 30px;
+  }
+
+  .btnPagina, .numeroPagina {
+    width: 35px;
+    height: 35px;
+    font-size: 13px;
+    border-radius: 8px;
   }
 
 }
