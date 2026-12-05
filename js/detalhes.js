@@ -1,7 +1,7 @@
 const linkVoltar = document.querySelector('.voltar-mural');
 
 if (linkVoltar && document.referrer) {
-  const mural = new URL(linkVoltar.href, window.location.origin);
+  const mural = new URL(linkVoltar.href);
   const paginaAnterior = new URL(document.referrer);
 
   if (
@@ -13,45 +13,31 @@ if (linkVoltar && document.referrer) {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const estaLogado = Boolean(
-    localStorage.getItem('usuarioLogado') ||
-    localStorage.getItem('usuario') ||
-    localStorage.getItem('token') ||
-    sessionStorage.getItem('usuarioLogado'),
-  );
-  const botoesCabecalho = document.querySelector(
-    'header.cabecalho .botoes-cabecalho',
-  );
-  const linkPlanos = document.getElementById('linkPlanos');
+const botoesLogado = document.getElementById('botoesLogado');
+const botaoSair = document.getElementById('botaoSair');
+const linkPlanos = document.getElementById('linkPlanos');
 
-  if (!estaLogado) {
-    if (linkPlanos) {
-      linkPlanos.style.display = 'none';
-    }
+const estaLogado = Boolean(
+  localStorage.getItem('usuarioLogado') ||
+  localStorage.getItem('usuario') ||
+  localStorage.getItem('token') ||
+  sessionStorage.getItem('usuarioLogado'),
+);
 
-    if (botoesCabecalho) {
-      botoesCabecalho.innerHTML = `
-        <a href="/pages/login.html" class="btn-cabecalho">Login</a>
-        <a href="/pages/cadastro.html" class="btn-cabecalho">Cadastre-se</a>
-      `;
-    }
-    return;
-  }
+if (botoesLogado) {
+  botoesLogado.hidden = !estaLogado;
+}
 
-  if (linkPlanos) {
-    linkPlanos.style.display = '';
-  }
-});
+if (linkPlanos) {
+  linkPlanos.hidden = !estaLogado;
+}
 
-document.addEventListener('click', (evento) => {
-  const botaoSair = evento.target.closest('#botaoSair');
-  if (!botaoSair) return;
-
-  evento.preventDefault();
-  localStorage.removeItem('usuarioLogado');
-  localStorage.removeItem('usuario');
-  localStorage.removeItem('token');
-  sessionStorage.removeItem('usuarioLogado');
-  window.location.href = '/pages/inicio.html';
-});
+if (botaoSair) {
+  botaoSair.addEventListener('click', () => {
+    localStorage.removeItem('usuarioLogado');
+    localStorage.removeItem('usuario');
+    localStorage.removeItem('token');
+    sessionStorage.removeItem('usuarioLogado');
+    window.location.href = 'inicio.html';
+  });
+}
