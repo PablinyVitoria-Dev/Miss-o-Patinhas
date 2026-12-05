@@ -1,42 +1,76 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Detalhes do Animal | Missão Patinhas</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap">
-    <link rel="stylesheet" href="/css/style.css">
-    <scrip src="./detalhes.js" defer></scrip>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/detalhes.js" defer></script>
   </head>
   <body>
-    <header class="cabecalho"> 
+    <header class="cabecalho">
       <div class="marca">
-        <img src="/assets/icons/logo-pata-transparente.png" alt="">
+        <img
+          src="/assets/icons/logo-pata-transparente.png"
+          alt="Logo Missão Patinhas"
+        />
         <strong>Missão Patinhas</strong>
       </div>
 
       <nav class="menu-cabecalho" aria-label="Menu principal">
-        <span>Início</span>
-        <span>Mural</span>
-        <span>Cadastro</span>
-        <span class="pagina-ativa" aria-current="page">Detalhes do Animal</span>
+        <a href="/pages/inicio.html">Início</a>
+        <a href="/pages/mural.html">Mural</a>
+        <a href="/pages/cadastropet.html">Cadastro</a>
+        <a
+          href="/pages/detalhesanimal.html"
+          class="pagina-ativa"
+          aria-current="page"
+        >
+          Detalhes do Animal
+        </a>
+        <a href="/pages/divulgacao.html" id="linkPlanos">Planos</a>
       </nav>
-      <img class="patinha-cabecalho" src="/assets/icons/patinha-logo.png" alt="" width="64" height="64">
+
+      <div class="botoes-cabecalho">
+        <div class="perfilMenu">
+          <button
+            type="button"
+            class="perfil"
+            id="botaoPerfil"
+            aria-label="Perfil"
+          >
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <button type="button" id="botaoSair">Sair da conta</button>
+        </div>
+      </div>
     </header>
 
     <main>
       <a class="voltar-mural" href="/pages/mural.html">
         <span aria-hidden="true">⟵</span> Voltar para o mural
       </a>
+
       <article class="ficha-thor">
-        <img src="/assets/icons/image_thor.jpg" alt="Thor sentado na grama">
+        <img src="/assets/icons/image_thor.jpg" alt="Thor sentado na grama" />
 
         <div class="informacoes-animal">
           <p class="status-animal" id="situacao-animal">PERDIDO</p>
           <h1 id="nome-animal">Thor</h1>
-          <p>Cachorro caramelo, muito dócil e brincalhão. Sente falta da família</p>
+          <p>
+            Cachorro caramelo, muito dócil e brincalhão. Sente falta da família
+          </p>
+
           <p class="linha-detalhe">
-            <img src="/assets/icons/Patinha Laranja.png" alt="">
+            <img src="/assets/icons/Patinha Laranja.png" alt="" />
             <span>
               <strong>Espécie:</strong>
               <span id="especie-animal">vira-lata</span>
@@ -44,34 +78,37 @@
           </p>
 
           <p class="linha-detalhe">
-            <img src="/assets/icons/etiqueta-laranja.png" alt="">
+            <img src="/assets/icons/etiqueta-laranja.png" alt="" />
             <span>
               <strong>Características:</strong>
-              <span id="caracteristicas-animal">Porte médio, pelagem caramelo com peito branco, usa coleira preta.
+              <span id="caracteristicas-animal">
+                Porte médio, pelagem caramelo com peito branco, usa coleira
+                preta.
               </span>
             </span>
           </p>
 
           <p class="linha-detalhe">
-            <img src="/assets/icons/mapa-laranja.png" alt="">
+            <img src="/assets/icons/mapa-laranja.png" alt="" />
             <span>
-              <strong>Região:</strong> <span id="regiao-animal">São Paulo - SP</span>
-              <br>
-              <span id="local-animal">Visto pela última vez no bairro Vila Madalena.</span>
+              <strong>Região:</strong>
+              <span id="regiao-animal">São Paulo - SP</span>
+              <br />
+              <span id="local-animal"
+                >Visto pela última vez no bairro Vila Madalena.</span
+              >
             </span>
-          </P>
+          </p>
 
           <p class="linha-detalhe">
-            <img src="/assets/icons/calendario-laranja.png" alt="">
+            <img src="/assets/icons/calendario-laranja.png" alt="" />
             <span>
-          <strong>Data:</strong> 
-          <span id="data-animal">12 de Abril de 2026</span></span>
+              <strong>Data:</strong>
+              <span id="data-animal">12 de Abril de 2026</span>
+            </span>
           </p>
 
           <button type="button" class="botao-contato">Entrar em contato</button>
-        </div>
-      </article>
-            </div>
         </div>
       </article>
     </main>
@@ -80,8 +117,11 @@
       <div class="conteudo-rodape">
         <div class="apresentacao-rodape">
           <div class="marca">
-            <img src="/assets/icons/logo-pata-transparente.png" alt="">
-            <strong>Missão<br>Patinhas</strong>
+            <img
+              src="/assets/icons/logo-pata-transparente.png"
+              alt="Logo Missão Patinhas"
+            />
+            <strong>Missão<br />Patinhas</strong>
           </div>
           <p>Juntos pelos animais!</p>
         </div>
@@ -93,12 +133,17 @@
         </nav>
 
         <div class="social-rodape">
-          <img src="/assets/icons/icone-instagram.png" alt="Instagram" width="65" height="70">
+          <img
+            src="/assets/icons/icone-instagram.png"
+            alt="Instagram"
+            width="65"
+            height="70"
+          />
         </div>
       </div>
 
       <p class="direitos-rodape">
-         © 2026 Missão Patinhas. Todos os direitos reservados.
+        © 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
   </body>
