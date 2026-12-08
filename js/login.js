@@ -1,41 +1,26 @@
+document.addEventListener('DOMContentLoaded', function () {
+  const formLogin = document.getElementById('formLogin');
 
-document.addEventListener("DOMContentLoaded", function () {
+  formLogin.addEventListener('submit', function (event) {
+    event.preventDefault();
 
-    const formLogin = document.getElementById("formLogin");
+    const email = document.getElementById('email').value.trim().toLowerCase();
+    const senha = document.getElementById('senha').value;
 
-    formLogin.addEventListener("submit", function (event) {
+    const usuarios = JSON.parse(localStorage.getItem('usuarios') || '[]');
 
-        event.preventDefault();
+    const usuarioEncontrado = usuarios.find(
+      (usuario) => usuario.email === email && usuario.senha === senha,
+    );
 
-        
-        const email = document.getElementById("email").value.trim().toLowerCase();
-        const senha = document.getElementById("senha").value;
+    if (usuarioEncontrado) {
+      alert('Login realizado com sucesso!');
 
-  
-        const usuarios = JSON.parse(localStorage.getItem("usuarios") || "[]");
+      sessionStorage.setItem('usuarioLogado', email);
 
-    
-        const usuarioEncontrado = usuarios.find(usuario =>
-            usuario.email === email && usuario.senha === senha
-        );
-
-       
-        if (usuarioEncontrado) {
-
-            alert("Login realizado com sucesso!");
-
-         
-            sessionStorage.setItem("usuarioLogado", email);
-
-           
-            window.location.href = "../index.html";
-
-        } else {
-
-            alert("E-mail ou senha incorretos!");
-
-        }
-
-    });
-
+      window.location.href = '../pages/index.html';
+    } else {
+      alert('E-mail ou senha incorretos!');
+    }
+  });
 });
