@@ -38,6 +38,6 @@ if (botaoSair) {
     localStorage.removeItem('usuario');
     localStorage.removeItem('token');
     sessionStorage.removeItem('usuarioLogado');
-    window.location.href = 'inicio.html';
+    window.location.href = '../index.html';
   });
 }

@@ -143,10 +143,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (estaLogado) {
     if (linkPlanos) {
       linkPlanos.style.display = '';
-      linkPlanos.href = './divulgacao.html';
+      linkPlanos.href = '../pages/planos.html';
     } else if (navMenu) {
       const novoLinkPlanos = document.createElement('a');
-      novoLinkPlanos.href = './divulgacao.html';
+      novoLinkPlanos.href = '../pages/planos.html';
       novoLinkPlanos.id = 'linkPlanos';
       novoLinkPlanos.textContent = 'Planos';
       navMenu.appendChild(novoLinkPlanos);
@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (botaoSair) {
         botaoSair.addEventListener('click', () => {
           localStorage.removeItem('usuarioLogado');
-          window.location.href = './inicio.html';
+          window.location.href = '../index.html';
         });
       }
     }
@@ -201,7 +201,7 @@ if (accountLinks) {
   if (botaoSair) {
     botaoSair.addEventListener('click', () => {
       localStorage.removeItem('usuarioLogado');
-      window.location.href = './inicio.html';
+      window.location.href = '../index.html';
     });
   }
 }

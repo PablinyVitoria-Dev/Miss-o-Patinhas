@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/css/divulgacao.css" />
+    <link rel="stylesheet" href="../css/planos.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -31,7 +31,6 @@
         <a href="./mural.html">Mural</a>
         <a href="./cadastro_animal.html">Cadastro</a>
         <a href="./detalhes_animal.html">Detalhes do Animal</a>
-        <a href="./planos.html">Planos</a>
       </nav>
 
       <div class="botoesHeader">
@@ -99,7 +98,7 @@
               linkPlanos.style.display = '';
             } else if (navMenu) {
               const novoLink = document.createElement('a');
-              novoLink.href = 'divulgacao.html';
+              novoLink.href = 'planos.html';
               novoLink.id = 'linkPlanos';
               novoLink.textContent = 'Planos';
               navMenu.appendChild(novoLink);
@@ -124,7 +123,7 @@
               if (botaoSair) {
                 botaoSair.addEventListener('click', () => {
                   localStorage.removeItem('usuarioLogado');
-                  window.location.href = './inicio.html';
+                  window.location.href = '../index.html';
                 });
               }
             }
@@ -147,13 +146,12 @@
 
         <span class="separador separadorVerde"></span>
 
-     
         <nav class="menuFooter">
-          <a href="./inicio.html">Início</a>
+          <a href="../index.html">Home</a>
           <a href="./mural.html">Mural</a>
-          <a href="./cadastropet.html">Cadastro</a>
-            <a href="./index.html">Detalhes do Animal </a>
-              <a href="./divulgacao.html">planos </a>
+          <a href="./cadastro_animal.html">Cadastro</a>
+          <a href="./detalhes_animal.html">Detalhes do Animal </a>
+          <a href="./planos.html">Planos </a>
         </nav>
 
         <span class="separador separadorLaranja"></span>

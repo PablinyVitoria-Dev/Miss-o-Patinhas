@@ -10,7 +10,7 @@ const confirmarSenha = document.getElementById("confirmarSenha");
 formCadastro.addEventListener("submit", function (event) {
   event.preventDefault(); // Impede a página de recarregar sozinha
 
-  // 1. Verifica se as senhas são iguais
+  // 1 Verifica se as senhas são iguais
   if (senha.value !== confirmarSenha.value) {
     alert("As senhas não são iguais!");
     return;
@@ -22,5 +22,5 @@ formCadastro.addEventListener("submit", function (event) {
 
   // 3. Avisa que deu certo e manda para a página inicial ou de login
   alert("Conta criada com sucesso!");
-  window.location.href = "inicio.html"; // ou "login.html"
+  window.location.href = "../pages/login.html";
 });

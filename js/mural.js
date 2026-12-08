@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (estaLogado) {
     if (navMenu && !document.getElementById('linkPlanos')) {
       const linkPlanos = document.createElement('a');
-      linkPlanos.href = './divulgacao.html';
+      linkPlanos.href = '../pages/planos.html';
       linkPlanos.id = 'linkPlanos';
       linkPlanos.textContent = 'Planos';
       navMenu.appendChild(linkPlanos);
@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (botaoSair) {
         botaoSair.addEventListener('click', () => {
           localStorage.removeItem('usuarioLogado');
-          window.location.href = './inicio.html';
+          window.location.href = '../index.html';
         });
       }
     }

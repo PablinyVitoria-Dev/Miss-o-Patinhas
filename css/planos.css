@@ -482,7 +482,7 @@ main {
   }
 }
 
-.menu a[href='divulgacao.html'],
+.menu a[href='./planos.html'],
 .menu a#linkPlanos {
   background-color: #467b57;
   color: white;
