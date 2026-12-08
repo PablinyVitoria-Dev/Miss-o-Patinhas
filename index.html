@@ -1,112 +1,269 @@
-<!doctype html>
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Detalhes do Animal | Missão Patinhas</title>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap"
-    />
-    <link rel="stylesheet" href="../css/style.css" />
-    <script src="../js/detalhes.js" defer></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
+    <link rel="stylesheet" href="./css/inicio.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Home</title>
   </head>
+
   <body>
-    <header class="cabecalho">
-      <nav class="menu" aria-label="Menu principal">
-        <div class="logo">
-          <img src="../assets/icons/logo patinhas sem fundo.png" alt="" />
-          <h2 class="nomeLogo">Missão patinhas</h2>
-        </div>
-
-        <div class="linksMenu">
-          <a class="linkMenu" href="inicio.html">Início</a>
-          <a class="linkMenu" href="mural.html">Mural</a>
-          <a class="linkMenu" href="cadastropet.html">Cadastro</a>
-          <a class="linkMenu" href="index.html" aria-current="page"
-            >Detalhes do Animal</a>
-
-          <a class="linkMenu" href="divulgacao.html" id="LinkPlanos">Planos</a>
-        </div>
-
-        <button
-          type="button"
-          class="botaoMenu"
-          id="botaoMenu"
-          aria-label="Abrir menu"
-          aria-expanded="false"
+    <main class="conteudoPrincipal">
+      <div class="topo">
+        <svg
+          class="ondas"
+          viewBox="0 0 1440 1024"
+          preserveAspectRatio="none"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
         >
-          <i class="fa-solid fa-bars" aria-hidden="true"></i>
-        </button>
+          <defs>
+            <linearGradient
+              id="gradLaranja"
+              x1="-15.199"
+              y1="334.167"
+              x2="1439.8"
+              y2="876.167"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stop-color="#D1824C" />
+              <stop offset="0.33" stop-color="#D98B52" />
+              <stop offset="0.66" stop-color="#E6A15C" />
+              <stop offset="1" stop-color="#F2C6A0" />
+            </linearGradient>
 
-        <div class="conta-cabecalho botoesMenu">
-          <i class="fa-solid fa-user iconePerfil" aria-hidden="true"></i>
-          <button type="button" id="botaoSair">Sair da conta</button>
-        </div>
-      </nav>
-    </header>
+            <linearGradient
+              id="gradBege"
+              x1="-3.69903"
+              y1="768.167"
+              x2="1439.8"
+              y2="444.167"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop stop-color="#FFF0E5" />
+              <stop offset="0.5" stop-color="#FFE8D9" />
+              <stop offset="1" stop-color="#FFDCC9" />
+            </linearGradient>
+          </defs>
 
-    <main>
-      <a class="voltar-mural" href="mural.html">
-        <span aria-hidden="true">⟵</span> Voltar para o mural
-      </a>
+          <path
+            d="M-0.199034 -21.3333H1439.8V974.423C1439.8 974.423 1370.8 757.917 1070.8 962.667C770.801 1167.42 461.801 751.033 184.301 846.41C-93.1991 941.787 -0.199034 1023.67 -0.199034 1023.67V-21.3333Z"
+            fill="url(#gradLaranja)"
+          />
 
-      <article class="ficha-thor">
-        <img src="../assets/icons/image_thor.jpg" alt="Thor sentado na grama" />
+          <path
+            d="M-0.199043 212.667C135.801 61.6667 328.801 258.667 488.301 279.167C647.801 299.667 932.3 206.667 982.301 -6.33334C1032.3 -219.333 1439.8 -6.33334 1439.8 -6.33334V707.667L1174.3 795.167C1174.3 795.167 1021.01 872.701 914.301 884.167C664.503 911.007 599.301 679.167 341.801 679.167C84.301 679.167 -47.699 815.167 -47.699 815.167C-47.699 815.167 -136.199 363.667 -0.199043 212.667Z"
+            fill="url(#gradBege)"
+          />
+        </svg>
 
-        <div class="informacoes-animal">
-          <p class="status-animal" id="situacao-animal">PERDIDO</p>
-          <h1 id="nome-animal">Thor</h1>
-          <p>
-            Cachorro caramelo, muito dócil e brincalhão. Sente falta da família
-          </p>
+        <header class="cabecalho">
+          <nav class="menu">
+            <div class="logo">
+              <img
+                src="../assets/icons/logo patinhas sem fundo.png"
+                alt="Logo do site"
+              />
+              <h2 class="nomeLogo">Missão patinhas</h2>
+            </div>
 
-          <p class="linha-detalhe">
-            <img src="../assets/icons/patinha-laranja.png" alt="" />
-            <span>
-              <strong>Espécie:</strong>
-              <span id="especie-animal">vira-lata</span>
-            </span>
-          </p>
+            <div class="linksMenu">
+              <a class="linkMenu" href="./index.html">Home</a>
 
-          <p class="linha-detalhe">
-            <img src="../assets/icons/etiqueta-laranja.png" alt="" />
-            <span>
-              <strong>Características:</strong>
-              <span id="caracteristicas-animal">
-                Porte médio, pelagem caramelo com peito branco, usa coleira
-                preta.
-              </span>
-            </span>
-          </p>
-
-          <p class="linha-detalhe">
-            <img src="../assets/icons/mapa-laranja.png" alt="" />
-            <span>
-              <strong>Região:</strong>
-              <span id="regiao-animal">São Paulo - SP</span>
-              <br />
-              <span id="local-animal"
-                >Visto pela última vez no bairro Vila Madalena.</span
+              <a
+                class="linkMenu"
+                href="./pages/mural.html"
+                onclick="verificarLogin(event)"
               >
-            </span>
-          </p>
+                Mural
+              </a>
 
-          <p class="linha-detalhe">
-            <img src="../assets/icons/calendario-laranja.png" alt="" />
-            <span>
-              <strong>Data:</strong>
-              <span id="data-animal">12 de Abril de 2026</span>
-            </span>
-          </p>
+              <a
+                class="linkMenu"
+                href="./pages/cadastro_animal.html"
+                onclick="verificarLogin(event)"
+              >
+                Cadastro
+              </a>
 
-          <button type="button" class="botao-contato">Entrar em contato</button>
+              <a
+                class="linkMenu"
+                href="./pages/detalhes_animal.html"
+                onclick="verificarLogin(event)"
+              >
+                Detalhes do Animal
+              </a>
+
+              <a class="linkMenu" href="./pages/planos.html" id="linkPlanos" hidden>
+                Planos
+              </a>
+            </div>
+
+            <button
+              type="button"
+              class="botaoMenu"
+              id="botaoMenu"
+              aria-label="Abrir menu"
+              aria-expanded="false"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="botoesMenu" id="botoesDeslogado">
+              <a class="login" href="./pages/login.html">Login</a>
+              <a class="cadastro" href="./pages/cadastro_usuario.html">Cadastre-se</a>
+            </div>
+
+            <div class="botoesMenu" id="botoesLogado" hidden>
+              <div class="perfilMenu">
+                <button
+                  type="button"
+                  class="perfil"
+                  id="botaoPerfil"
+                  aria-label="Perfil"
+                  aria-expanded="false"
+                >
+                  <i class="fa-solid fa-user"></i>
+                </button>
+
+                <button type="button" id="botaoSair">Sair da conta</button>
+              </div>
+            </div>
+          </nav>
+        </header>
+
+        <section class="inicio">
+          <div class="inicioTexto">
+            <h1 class="tituloInicio">Juntos Pelos Animais!</h1>
+
+            <p class="paragrafoInicio">
+              O Missão Patinhas conecta pessoas que querem ajudar animais
+              perdidos ou encontrados, facilitando a divulgação e o reencontro
+              com suas famílias.
+            </p>
+
+            <a
+              href="./pages/mural.html"
+              class="botaoMural"
+              onclick="verificarLogin(event)"
+            >
+              Conheça o Mural
+            </a>
+          </div>
+
+          <div class="inicioImagens">
+            <img
+              src="../assets/icons/Dog e cat novos MP.png"
+              alt="Cachorro e gato"
+            />
+          </div>
+        </section>
+      </div>
+
+      <section class="sobre">
+        <h2 class="tituloSobre">Sobre o Projeto</h2>
+        <p class="paragrafoSobre">
+          O Missão Patinhas é uma plataforma que conecta pessoas para ajudar
+          animais perdidos ou encontrados. Reunimos todas as informações em um
+          único lugar, tornando mais fácil o reencontro com suas famílias.
+        </p>
+      </section>
+
+      <section class="problema">
+        <h2 class="tituloProblema">O Problema</h2>
+        <p class="paragrafoProblema">
+          Encontrar informações sobre animais perdidos ou encontrados pode ser
+          um grande desafio. Essas divulgações geralmente acontecem de forma
+          dispersa, em diferentes redes sociais, o que dificulta o acesso e o
+          reencontro com suas famílias.
+        </p>
+      </section>
+
+      <section class="comoFunciona">
+        <h2 class="tituloComoFunciona">Como Funciona?</h2>
+
+        <div class="etapa">
+          <i class="fa-solid fa-user"></i>
+          <p>
+            Entre ou cadastre-se: crie sua conta ou faça login na plataforma.
+          </p>
         </div>
-      </article>
+
+        <div class="etapa">
+          <i class="fa-solid fa-calendar-days"></i>
+          <p>
+            Cadastre um animal: informe fotos, características e localização.
+          </p>
+        </div>
+
+        <div class="etapa">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <p>Filtre as publicações: busque por região e situação.</p>
+        </div>
+
+        <div class="etapa">
+          <i class="fa-solid fa-eye"></i>
+          <p>Visualize os detalhes: confira as informações do animal.</p>
+        </div>
+
+        <div class="etapa">
+          <i class="fa-solid fa-circle-check"></i>
+          <p>
+            Marque como encontrado: atualize a situação quando houver o
+            reencontro.
+          </p>
+        </div>
+      </section>
+
+      <section class="paginas">
+        <h2 class="tituloPagina">Explore o Missão Patinhas</h2>
+        <p>Conheça nossas funcionalidades e faça parte dessa missão!</p>
+        <div class="paginaItem">
+          <i class="fa-solid fa-house"></i>
+          <h3>Início</h3>
+        </div>
+
+        <div class="paginaItem">
+          <i class="fa-solid fa-bell"></i>
+          <h3>Mural</h3>
+        </div>
+
+        <div class="paginaItem">
+          <i class="fa-solid fa-bone"></i>
+          <h3>Cadastro do animal</h3>
+        </div>
+
+        <div class="paginaItem">
+          <i class="fa-solid fa-paw"></i>
+          <h3>Detalhes do Animal</h3>
+        </div>
+      </section>
+
+      <section class="planos">
+        <h2 class="tituloPlanos">Conheça nossos planos!</h2>
+
+        <p class="paragrafoPlanos">
+          Escolha a melhor opção para divulgar seu animal e aumentar as chances
+          de encontrá-lo.
+        </p>
+
+        <article class="planoBasico">
+          <i class="fa-solid fa-paw"></i>
+          <h3>Básico</h3>
+          <p>Publique seu anúncio com foto e informações de contato.</p>
+        </article>
+
+        <article class="planoPremium">
+          <i class="fa-solid fa-star"></i>
+          <h3>Premium</h3>
+          <p>Tenha mais destaque no mural e adicione até quatro fotos.</p>
+        </article>
+      </section>
     </main>
 
    
@@ -114,7 +271,7 @@
       <div class="footerTopo">
         <div class="logo">
           <img
-            src="/assets/icons/logo patinhas sem fundo.png"
+            src="../assets/icons/logo patinhas sem fundo.png"
             alt="Logo Missão Patinhas"
           />
           <h2 class="tituloFooter">Missão <br />Patinhas</h2>
@@ -127,7 +284,7 @@
           <a href="./inicio.html">Início</a>
           <a href="./mural.html">Mural</a>
           <a href="./cadastropet.html">Cadastro</a>
-            <a href="./index.html">detalhes do Animal </a>
+            <a href="./index.html">Detalhes do Animal </a>
               <a href="./divulgacao.html">Planos </a>
         </nav>
 
@@ -141,5 +298,20 @@
         &copy; 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
+
+    <div class="popupLogin" id="popupLogin" hidden>
+      <div class="conteudoPopup">
+        <h2>Você precisa fazer login!</h2>
+
+        <p>Entre na sua conta para acessar essa funcionalidade.</p>
+
+        <div class="botoesPopup">
+          <a href="./pages/login.html">Fazer login</a>
+          <button type="button" id="fecharPopup">Agora não</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/inicio.js"></script>
   </body>
 </html>

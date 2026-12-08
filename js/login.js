@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
       mostrarMensagem('Login feito com sucesso! Redirecionando...', 'sucesso');
 
       setTimeout(() => {
-        window.location.href = './inicio.html'; 
+        window.location.href = './index.html'; 
       }, 1000);
     } else {
       mostrarMensagem('E-mail ou senha incorretos.');
