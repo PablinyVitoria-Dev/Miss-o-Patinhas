@@ -1,91 +1,118 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="pt-br">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" href="../css/login.css" />
+
     <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
+        href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+        rel="stylesheet"
     />
+
     <title>Login</title>
-  </head>
+</head>
 
-  <body>
-    <main>
-      <section class="divisoria-esquerda">
+<body>
+
+<main>
+
+    <section class="divisoria-esquerda">
+
         <div>
-          <img
-            src="../assets/icons/ImagemLogin.png"
-            alt="Ilustração da tela de login"
-          />
-          <img
-            class="patinha laranja"
-            src="../assets/icons/pata-laranja.png"
-            alt="pata laranja"
-          />
-          <img
-            class="patinha verde"
-            src="../assets/icons/pata-verde.png"
-            alt="pata verde"
-          />
+            <img
+                src="../assets/icons/ImagemLogin.png"
+                alt="Ilustração da tela de login"
+            />
+
+            <img
+                class="patinha laranja"
+                src="../assets/icons/pata-laranja.png"
+                alt="pata laranja"
+            />
+
+            <img
+                class="patinha verde"
+                src="../assets/icons/pata-verde.png"
+                alt="pata verde"
+            />
         </div>
-      </section>
 
-      <section class="divisoria-direita">
-        <form action="#" method="post">
-          <img
-            class="patinha verde"
-            src="../assets/icons/pata-verde.png"
-            alt="pata verde"
-          />
-          <div class="form-header">
-            <h1 id="titulo-login">Seja Bem-Vindo!</h1>
-            <p>Entre na sua conta para continuar</p>
-          </div>
+    </section>
 
-          <div class="input-box email">
-            <label for="email">E-mail</label>
-            <div>
-              <i class="bx bxs-user" aria-hidden="true"></i>
-              <input
-                id="email"
-                name="email"
-                placeholder="E-mail"
-                type="email"
-                autocomplete="email"
-                required
-              />
+    <section class="divisoria-direita">
+
+        <form id="formLogin">
+
+            <img
+                class="patinha verde"
+                src="../assets/icons/pata-verde.png"
+                alt="pata verde"
+            />
+
+            <div class="form-header">
+                <h1 id="titulo-login">Seja Bem-Vindo!</h1>
+                <p>Entre na sua conta para continuar</p>
             </div>
-          </div>
 
-          <div class="input-box senha">
-            <label for="senha">Senha</label>
-            <div>
-              <i class="bx bxs-lock-alt" aria-hidden="true"></i>
-              <input
-                id="senha"
-                name="senha"
-                placeholder="Senha"
-                type="password"
-                autocomplete="current-password"
-                required
-              />
+            <div class="input-box email">
+
+                <label for="email">E-mail</label>
+
+                <div>
+                    <i class="bx bxs-user" aria-hidden="true"></i>
+
+                    <input
+                        id="email"
+                        name="email"
+                        placeholder="E-mail"
+                        type="email"
+                        autocomplete="email"
+                        required
+                    />
+                </div>
+
             </div>
-          </div>
 
-          <button type="submit" class="login">Entrar</button>
+            <div class="input-box senha">
 
-          <div class="register-link">
-            <p>
-              Não tem conta?
-              <a href="./cadastro_usuario.html">Cadastre-se</a>
-            </p>
-          </div>
+                <label for="senha">Senha</label>
+
+                <div>
+                    <i class="bx bxs-lock-alt" aria-hidden="true"></i>
+
+                    <input
+                        id="senha"
+                        name="senha"
+                        placeholder="Senha"
+                        type="password"
+                        autocomplete="current-password"
+                        required
+                    />
+                </div>
+
+            </div>
+
+            <button type="submit" class="login">
+                Entrar
+            </button>
+
+            <div class="register-link">
+                <p>
+                    Não tem conta?
+                    <a href="./cadastro_usuario.html">Cadastre-se</a>
+                </p>
+            </div>
+
         </form>
-      </section>
-    </main>
 
-    <script src="../js/login.js" defer></script>
-  </body>
+    </section>
+
+</main>
+
+<script src="../js/login.js" defer></script>
+
+</body>
 </html>

@@ -1,26 +1,51 @@
-const formCadastro = document.getElementById("formCadastro");
 
-const email = document.getElementById("email");
+document.addEventListener("DOMContentLoaded", function () {
 
-const senha = document.getElementById("senha");
+    const formCadastro = document.getElementById("formCadastro");
 
-const confirmarSenha = document.getElementById("confirmarSenha");
+    formCadastro.addEventListener("submit", function (event) {
 
-// Evento que acontece quando a pessoa tenta criar a conta
-formCadastro.addEventListener("submit", function (event) {
-  event.preventDefault(); // Impede a página de recarregar sozinha
+        event.preventDefault();
 
-  // 1 Verifica se as senhas são iguais
-  if (senha.value !== confirmarSenha.value) {
-    alert("As senhas não são iguais!");
-    return;
-  }
+        const email = document.getElementById("email").value.trim().toLowerCase();
+        const senha = document.getElementById("senha").value;
+        const confirmarSenha = document.getElementById("confirmarSenha").value;
 
-  // 2. Salva os dados no navegador (localStorage)
-  localStorage.setItem("email", email.value);
-  localStorage.setItem("senha", senha.value);
+        if (senha !== confirmarSenha) {
+            alert("As senhas não são iguais!");
+            return;
+        }
 
-  // 3. Avisa que deu certo e manda para a página inicial ou de login
-  alert("Conta criada com sucesso!");
-  window.location.href = "../pages/login.html";
+    
+        if (senha.length < 6) {
+            alert("A senha deve ter pelo menos 6 caracteres!");
+            return;
+        }
+
+        let usuarios = JSON.parse(localStorage.getItem("usuarios") || "[]");
+
+        const usuarioExiste = usuarios.some(usuario => usuario.email === email);
+
+        if (usuarioExiste) {
+            alert("Este e-mail já está cadastrado!");
+            return;
+        }
+
+      
+        const novoUsuario = {
+            email: email,
+            senha: senha
+        };
+
+        
+        usuarios.push(novoUsuario);
+
+        localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+        alert("Cadastro realizado com sucesso! Faça seu login.");
+
+        window.location.href = "./login.html";
+
+    });
+
 });
