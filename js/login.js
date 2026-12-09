@@ -1,26 +1,44 @@
-document.addEventListener('DOMContentLoaded', function () {
-  const formLogin = document.getElementById('formLogin');
 
-  formLogin.addEventListener('submit', function (event) {
-    event.preventDefault();
+document.addEventListener("DOMContentLoaded", function () {
 
-    const email = document.getElementById('email').value.trim().toLowerCase();
-    const senha = document.getElementById('senha').value;
+    const formLogin = document.getElementById("formLogin");
 
-    const usuarios = JSON.parse(localStorage.getItem('usuarios') || '[]');
+    formLogin.addEventListener("submit", function (event) {
 
-    const usuarioEncontrado = usuarios.find(
-      (usuario) => usuario.email === email && usuario.senha === senha,
-    );
+        event.preventDefault();
 
-    if (usuarioEncontrado) {
-      alert('Login realizado com sucesso!');
+        
+        const email = document.getElementById("email").value.trim().toLowerCase();
+        const senha = document.getElementById("senha").value;
 
-      sessionStorage.setItem('usuarioLogado', email);
+  
+        const usuarios = JSON.parse(localStorage.getItem("usuarios") || "[]");
 
-      window.location.href = '../pages/index.html';
-    } else {
-      alert('E-mail ou senha incorretos!');
-    }
-  });
+    
+        const usuarioEncontrado = usuarios.find(usuario =>
+            usuario.email === email && usuario.senha === senha
+        );
+
+       
+        if (usuarioEncontrado) {
+
+            alert("Login realizado com sucesso!");
+
+         
+            localStorage.setItem("usuarioLogado", email);
+
+           
+            const voltar = new URLSearchParams(window.location.search).get("voltar");
+            const destinoSeguro = voltar && /^[\w-]+\.html(\?[\w=&%-]*)?$/.test(voltar);
+
+            window.location.href = destinoSeguro ? "./" + voltar : "../index.html";
+
+        } else {
+
+            alert("E-mail ou senha incorretos!");
+
+        }
+
+    });
+
 });

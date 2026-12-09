@@ -1,0 +1,174 @@
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body footer.footer {
+  width: 100%;
+  background-color: transparent;
+  background-image: url('../assets/icons/footer.svg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%;
+  min-height: 240px;
+  margin: auto 0 0;
+  padding: 70px 15px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+body .footer .footerTopo {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 0 auto;
+  gap: 0;
+}
+
+body .footer .footerTopo .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  transform: none;
+}
+
+body .footer .footerTopo .logo img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+body .footer .tituloFooter {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+}
+
+body .footer .separador {
+  display: block;
+  width: 3px;
+  height: 90px;
+  margin: 0 30px;
+  flex-shrink: 0;
+  border-radius: 3px;
+}
+
+body .footer .separadorVerde {
+  background-color: #ffffff;
+  opacity: 0.6;
+}
+
+body .footer .separadorLaranja {
+  background-color: #e6a15c;
+}
+
+body .footer .menuFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+body .footer .menuFooter a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 0;
+  transition: 0.3s;
+}
+
+body .footer .menuFooter a:hover {
+  color: #ffe8d9;
+  text-decoration: underline;
+}
+
+body .footer .footerTopo > a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0;
+  transition: 0.3s;
+}
+
+body .footer .footerTopo > a i {
+  font-size: 56px !important;
+}
+
+body .footer .footerTopo > a:hover {
+  transform: scale(1.15);
+}
+
+body .footer .copyFooter {
+  margin: 0;
+  text-align: center;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+@media (max-width: 787px) {
+  body footer.footer {
+    background-image: url('../assets/icons/footer-mobile.svg');
+    min-height: 0;
+    padding: 60px 20px 20px;
+    gap: 20px;
+  }
+
+  body .footer .footerTopo {
+    flex-direction: column;
+    width: 100%;
+    gap: 18px;
+  }
+
+  body .footer .footerTopo .logo img {
+    width: 70px;
+    height: 70px;
+  }
+
+  body .footer .tituloFooter {
+    font-size: 22px;
+  }
+
+  body .footer .separador {
+    width: 70%;
+    max-width: 260px;
+    height: 2px;
+    margin: 0;
+  }
+
+  body .footer .menuFooter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    gap: 12px 20px;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  body .footer .menuFooter a {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  body .footer .menuFooter a:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  body .footer .footerTopo > a i {
+    font-size: 40px !important;
+  }
+
+  body .footer .copyFooter {
+    font-size: 12px;
+  }
+}

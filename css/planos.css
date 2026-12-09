@@ -70,13 +70,6 @@ body {
   transition: 0.3s;
 }
 
-.menu a:last-child {
-  background-color: #467b57;
-  color: white;
-  padding: 5px 10px;
-  border-radius: 20px;
-}
-
 .botoesHeader {
   display: flex;
   align-items: center;
@@ -266,7 +259,7 @@ main {
 }
 
 .footer {
-  background-image: url('../assets/icons/footer.png');
+  background-image: url('../assets/icons/footer.svg');
   background-repeat: no-repeat;
   background-position: center top;
   background-size: 100% 100%;
@@ -480,14 +473,6 @@ main {
     margin-top: 20px;
     text-align: center;
   }
-}
-
-.menu a[href='./planos.html'],
-.menu a#linkPlanos {
-  background-color: #467b57;
-  color: white;
-  padding: 5px 10px;
-  border-radius: 20px;
 }
 
 .perfilMenu {

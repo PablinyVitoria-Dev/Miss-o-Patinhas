@@ -15,28 +15,49 @@
       rel="stylesheet"
     />
     <title>Divulgação</title>
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
   </head>
   <body>
-    <header class="header">
-      <div class="logo">
-        <img
-          src="../assets/icons/logo patinhas sem fundo.png"
-          alt="Logo Missão Patinhas"
-        />
-        <h2 class="tituloHeader">Missão Patinhas</h2>
-      </div>
-
+    <header class="cabecalho">
       <nav class="menu">
-        <a href="../index.html">Home</a>
-        <a href="./mural.html">Mural</a>
-        <a href="./cadastro_animal.html">Cadastro</a>
-        <a href="./detalhes_animal.html">Detalhes do Animal</a>
-      </nav>
+        <div class="logo">
+          <img src="../assets/icons/logo-pata-transparente.png" alt="Logo do site" />
+          <h2 class="nomeLogo">Missão patinhas</h2>
+        </div>
 
-      <div class="botoesHeader">
-        <a href="./login.html" class="btnLogin">Login</a>
-        <a href="./cadastro.html" class="btnCadastro">Cadastre-se</a>
-      </div>
+        <div class="linksMenu">
+          <a class="linkMenu" href="../index.html">Início</a>
+          <a class="linkMenu" href="./mural.html">Mural</a>
+          <a class="linkMenu" href="./cadastro_animal.html">Cadastro</a>
+          <a class="linkMenu" href="./detalhes_animal.html">Detalhes do Animal</a>
+          <a class="linkMenu" href="./planos.html" id="linkPlanos" aria-current="page" hidden>Planos</a>
+        </div>
+
+        <button
+          type="button"
+          class="botaoMenu"
+          id="botaoMenu"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="botoesMenu" id="botoesDeslogado">
+          <a class="login" href="./login.html">Login</a>
+          <a class="cadastro" href="./cadastro_usuario.html">Cadastre-se</a>
+        </div>
+
+        <div class="botoesMenu" id="botoesLogado" hidden>
+          <div class="perfilMenu">
+            <button type="button" class="perfil" id="botaoPerfil" aria-label="Perfil">
+              <i class="fa-solid fa-user"></i>
+            </button>
+            <button type="button" id="botaoSair">Sair da conta</button>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <main>
@@ -80,58 +101,6 @@
           <button type="button" class="btnPlano">Escolher Premium</button>
         </section>
       </div>
-
-      <script>
-        document.addEventListener('DOMContentLoaded', () => {
-          const navMenu = document.querySelector('header.header .menu');
-          const botoesHeader = document.querySelector(
-            'header.header .botoesHeader',
-          );
-          const estaLogado = localStorage.getItem('usuarioLogado');
-          const linkPlanos = navMenu
-            ? navMenu.querySelector('a[href="divulgacao.html"], #linkPlanos')
-            : null;
-
-          if (estaLogado) {
-            if (linkPlanos) {
-              linkPlanos.id = 'linkPlanos';
-              linkPlanos.style.display = '';
-            } else if (navMenu) {
-              const novoLink = document.createElement('a');
-              novoLink.href = 'planos.html';
-              novoLink.id = 'linkPlanos';
-              novoLink.textContent = 'Planos';
-              navMenu.appendChild(novoLink);
-            }
-
-            if (botoesHeader) {
-              botoesHeader.innerHTML = `
-              <div class="perfilMenu">
-                <button
-                  type="button"
-                  class="perfil"
-                  id="botaoPerfil"
-                  aria-label="Perfil"
-                >
-                  <i class="fa-solid fa-user"></i>
-                </button>
-                <button type="button" id="botaoSair">Sair da conta</button>
-              </div>
-            `;
-
-              const botaoSair = document.getElementById('botaoSair');
-              if (botaoSair) {
-                botaoSair.addEventListener('click', () => {
-                  localStorage.removeItem('usuarioLogado');
-                  window.location.href = '../index.html';
-                });
-              }
-            }
-          } else if (linkPlanos) {
-            linkPlanos.style.display = 'none';
-          }
-        });
-      </script>
     </main>
 
     <footer class="footer">
@@ -164,5 +133,6 @@
         &copy; 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
+    <script src="../js/header.js"></script>
   </body>
 </html>

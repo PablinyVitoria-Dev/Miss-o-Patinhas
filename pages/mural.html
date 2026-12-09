@@ -17,27 +17,50 @@
       rel="stylesheet"
     />
     <title>Mural</title>
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/animais.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
   </head>
   <body>
-    <header class="header">
-      <div class="logo">
-        <img
-          src="../assets/icons/logo patinhas sem fundo.png"
-          alt="Logo Missão Patinhas"
-        />
-        <h2 class="tituloHeader">Missão Patinhas</h2>
-      </div>
+    <header class="cabecalho">
       <nav class="menu">
-        <a href="../index.html">Home</a>
-        <a href="./mural.html">Mural</a>
-        <a href="./cadastro_animal.html">Cadastro</a>
-        <a href="./detalhes_animal.html">Detalhes do Animal</a>
-      </nav>
+        <div class="logo">
+          <img src="../assets/icons/logo-pata-transparente.png" alt="Logo do site" />
+          <h2 class="nomeLogo">Missão patinhas</h2>
+        </div>
 
-      <div class="botoesHeader">
-        <a href="./login.html" class="btnLogin">Login</a>
-        <a href="./cadastro.html" class="btnCadastro">Cadastre-se</a>
-      </div>
+        <div class="linksMenu">
+          <a class="linkMenu" href="../index.html">Início</a>
+          <a class="linkMenu" href="./mural.html" aria-current="page">Mural</a>
+          <a class="linkMenu" href="./cadastro_animal.html">Cadastro</a>
+          <a class="linkMenu" href="./detalhes_animal.html">Detalhes do Animal</a>
+          <a class="linkMenu" href="./planos.html" id="linkPlanos" hidden>Planos</a>
+        </div>
+
+        <button
+          type="button"
+          class="botaoMenu"
+          id="botaoMenu"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <div class="botoesMenu" id="botoesDeslogado">
+          <a class="login" href="./login.html">Login</a>
+          <a class="cadastro" href="./cadastro_usuario.html">Cadastre-se</a>
+        </div>
+
+        <div class="botoesMenu" id="botoesLogado" hidden>
+          <div class="perfilMenu">
+            <button type="button" class="perfil" id="botaoPerfil" aria-label="Perfil">
+              <i class="fa-solid fa-user"></i>
+            </button>
+            <button type="button" id="botaoSair">Sair da conta</button>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <main>
@@ -47,87 +70,54 @@
         a compartilhar
       </h2>
 
-      <div class="imgMapa">
-        <div class="imgMapaUm">
-          <img src="../assets/icons/Imagem local.png" alt="icone mapa" />
+      <section id="filtros" aria-label="Filtros do mural">
+        <div class="regiao">
+          <label class="subtituloFiltros" for="filtro-regiao">Região</label>
+          <select id="filtro-regiao" class="seletorFiltro">
+            <option value="">Todas as regiões</option>
+          </select>
         </div>
-        <div class="imgMapaDois">
-          <img src="../assets/icons/Imagem local.png" alt="icone mapa" />
+        <div class="situacao">
+          <label class="subtituloFiltros" for="filtro-situacao">Situação</label>
+          <select id="filtro-situacao" class="seletorFiltro">
+            <option value="">Todas</option>
+            <option value="Perdido">Perdidos</option>
+            <option value="Encontrado">Encontrados</option>
+          </select>
+        </div>
+        <div class="especies">
+          <label class="subtituloFiltros" for="filtro-especie">Espécies</label>
+          <select id="filtro-especie" class="seletorFiltro">
+            <option value="">Todas</option>
+            <option value="Cachorro">Cachorros</option>
+            <option value="Gato">Gatos</option>
+            <option value="Outro">Outros</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="barraMural">
+        <div class="buscaMural">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <label class="somenteLeitor" for="filtro-busca">Buscar no mural</label>
+          <input
+            id="filtro-busca"
+            type="search"
+            placeholder="Buscar por nome, bairro ou cidade"
+          />
+        </div>
+        <p class="resumoMural" id="resumo-mural" role="status"></p>
+        <div class="acoesBarra">
+          <button type="button" class="botaoLimpar" id="limpar-filtros" hidden>
+            <i class="fa-solid fa-filter-circle-xmark" aria-hidden="true"></i>
+            Limpar filtros
+          </button>
         </div>
       </div>
 
-      <section id="filtros">
-        <div class="regiao">
-          <h2 class="subtituloFiltros">Região</h2>
-          <p>Selecionar região</p>
-        </div>
-        <div class="situacao">
-          <h2 class="subtituloFiltros">Situação</h2>
-          <p>Selecionar situação</p>
-        </div>
-        <div class="especies">
-          <h2 class="subtituloFiltros">Espécies</h2>
-          <p>Selecionar espécies</p>
-        </div>
-      </section>
+      <section class="mural" id="lista-animais" aria-live="polite"></section>
 
-      <section class="mural">
-        <label class="enviarFoto">
-          <input type="file" class="inputFoto" accept="image/png, image/jpeg" />
-          <img
-            src="../assets/icons/iconeCamera.png"
-            alt="Câmera"
-            class="iconeCamera"
-          />
-          <p>Clique para adicionar<br />uma foto do animal</p>
-          <small>JPG ou PNG<br />Máx. 5 MB</small>
-        </label>
-
-        <label class="enviarFoto">
-          <input type="file" class="inputFoto" accept="image/png, image/jpeg" />
-          <img
-            src="../assets/icons/iconeCamera.png"
-            alt="Câmera"
-            class="iconeCamera"
-          />
-          <p>Clique para adicionar<br />uma foto do animal</p>
-          <small>JPG ou PNG<br />Máx. 5 MB</small>
-        </label>
-
-        <label class="enviarFoto">
-          <input type="file" class="inputFoto" accept="image/png, image/jpeg" />
-          <img
-            src="../assets/icons/iconeCamera.png"
-            alt="Câmera"
-            class="iconeCamera"
-          />
-          <p>Clique para adicionar<br />uma foto do animal</p>
-          <small>JPG ou PNG<br />Máx. 5 MB</small>
-        </label>
-
-        <label class="enviarFoto">
-          <input type="file" class="inputFoto" accept="image/png, image/jpeg" />
-          <img
-            src="../assets/icons/iconeCamera.png"
-            alt="Câmera"
-            class="iconeCamera"
-          />
-          <p>Clique para adicionar<br />uma foto do animal</p>
-          <small>JPG ou PNG<br />Máx. 5 MB</small>
-        </label>
-      </section>
-
-      <nav class="paginas" aria-label="Navegação das páginas no mural">
-        <button class="btnPagina" id="anterior">
-          <i class="fa-solid fa-chevron-left"></i>
-        </button>
-        <button class="numeroPagina atual" data-pagina="1">1</button>
-        <button class="numeroPagina" data-pagina="2">2</button>
-        <button class="numeroPagina" data-pagina="3">3</button>
-        <button class="btnPagina" id="proximo">
-          <i class="fa-solid fa-chevron-right"></i>
-        </button>
-      </nav>
+      <nav class="paginas" id="paginacao" aria-label="Navegação das páginas no mural"></nav>
     </main>
 
     <footer class="footer">
@@ -161,6 +151,8 @@
       </p>
     </footer>
 
+    <script src="../js/animais.js"></script>
     <script src="../js/mural.js"></script>
+    <script src="../js/header.js"></script>
   </body>
 </html>

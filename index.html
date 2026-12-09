@@ -1,3 +1,4 @@
+<!doctype html>
 <html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
@@ -5,10 +6,11 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     />
-    <link rel="stylesheet" href="../css/inicio.css" />
+    <link rel="stylesheet" href="./css/inicio.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Home</title>
+    <link rel="stylesheet" href="./css/footer.css" />
   </head>
 
   <body>
@@ -66,7 +68,7 @@
           <nav class="menu">
             <div class="logo">
               <img
-                src="../assets/icons/logo-pata-transparente.png"
+                src="./assets/icons/logo-pata-transparente.png"
                 alt="Logo do site"
               />
               <h2 class="nomeLogo">Missão patinhas</h2>
@@ -75,13 +77,17 @@
             <div class="linksMenu">
               <a class="linkMenu" href="./index.html">Início</a>
 
-              <a class="linkMenu" href="./" onclick="verificarLogin(event)">
+              <a
+                class="linkMenu"
+                href="./pages/mural.html"
+                onclick="verificarLogin(event)"
+              >
                 Mural
               </a>
 
               <a
                 class="linkMenu"
-                href="./cadastro_animal.html"
+                href="./pages/cadastro_animal.html"
                 onclick="verificarLogin(event)"
               >
                 Cadastro
@@ -89,13 +95,18 @@
 
               <a
                 class="linkMenu"
-                href="./detalhes_animal.html"
+                href="./pages/detalhes_animal.html"
                 onclick="verificarLogin(event)"
               >
                 Detalhes do Animal
               </a>
 
-              <a class="linkMenu" href="./planos.html" id="linkPlanos" hidden>
+              <a
+                class="linkMenu"
+                href="./pages/planos.html"
+                id="linkPlanos"
+                hidden
+              >
                 Planos
               </a>
             </div>
@@ -111,8 +122,8 @@
             </button>
 
             <div class="botoesMenu" id="botoesDeslogado">
-              <a class="login" href="./login.html">Login</a>
-              <a class="cadastro" href="./cadastro_usuario.html">Cadastre-se</a>
+              <a class="login" href="./pages/login.html">Login</a>
+              <a class="cadastro" href="./pages/cadastro_usuario.html">Cadastre-se</a>
             </div>
 
             <div class="botoesMenu" id="botoesLogado" hidden>
@@ -144,7 +155,7 @@
             </p>
 
             <a
-              href="./mural.html"
+              href="./pages/mural.html"
               class="botaoMural"
               onclick="verificarLogin(event)"
             >
@@ -154,7 +165,7 @@
 
           <div class="inicioImagens">
             <img
-              src="../assets/icons/Dog e cat novos MP.png"
+              src="./assets/icons/Dog e cat novos MP.png"
               alt="Cachorro e gato"
             />
           </div>
@@ -266,7 +277,7 @@
       <div class="footerTopo">
         <div class="logo">
           <img
-            src="../assets/icons/logo-pata-transparente.png"
+            src="./assets/icons/logo-pata-transparente.png"
             alt="Logo Missão Patinhas"
           />
           <h2 class="tituloFooter">Missão <br />Patinhas</h2>
@@ -276,10 +287,10 @@
 
         <nav class="menuFooter">
           <a href="./index.html">Início</a>
-          <a href="./mural.html">Mural</a>
-          <a href="./cadastro_animal.html">Cadastro</a>
-          <a href="./detalhes_animal.html">Detalhes do Animal </a>
-          <a href="./planos.html">Planos </a>
+          <a href="./pages/mural.html">Mural</a>
+          <a href="./pages/cadastro_animal.html">Cadastro</a>
+          <a href="./pages/detalhes_animal.html">Detalhes do Animal </a>
+          <a href="./pages/planos.html">Planos </a>
         </nav>
 
         <span class="separador separadorLaranja"></span>
@@ -300,12 +311,12 @@
         <p>Entre na sua conta para acessar essa funcionalidade.</p>
 
         <div class="botoesPopup">
-          <a href="./login.html">Fazer login</a>
+          <a href="./pages/login.html">Fazer login</a>
           <button type="button" id="fecharPopup">Agora não</button>
         </div>
       </div>
     </div>
 
-    <script src="../js/inicio.js"></script>
+    <script src="./js/inicio.js"></script>
   </body>
 </html>

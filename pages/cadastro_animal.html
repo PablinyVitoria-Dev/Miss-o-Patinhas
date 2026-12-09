@@ -20,91 +20,76 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../css/styles.Cadastropet.css" />
+    <link rel="stylesheet" href="../css/header.css" />
+    <link rel="stylesheet" href="../css/animais.css" />
+    <link rel="stylesheet" href="../css/footer.css" />
   </head>
   <body>
-    <header class="site-header" id="topo">
-      <a class="brand" href="#topo" aria-label="Missão Patinhas, início">
-        <svg class="brand-mark" viewBox="0 0 64 70" aria-hidden="true">
-          <g fill="currentColor">
-            <ellipse
-              cx="14"
-              cy="16"
-              rx="8"
-              ry="11"
-              transform="rotate(-28 14 16)"
-            />
-            <ellipse cx="29" cy="8" rx="8" ry="11" />
-            <ellipse
-              cx="45"
-              cy="12"
-              rx="8"
-              ry="11"
-              transform="rotate(20 45 12)"
-            />
-            <ellipse
-              cx="56"
-              cy="25"
-              rx="7"
-              ry="10"
-              transform="rotate(34 56 25)"
-            />
-            <path
-              d="M11 37c0-12 10-19 21-19s21 8 21 20c0 11-9 23-21 29C20 59 11 48 11 37z"
-            />
-          </g>
-          <path
-            d="M33 31c-7-9-18 1-8 10l9 8 9-8c10-9-1-19-10-10z"
-            fill="#fff"
-          />
-          <path
-            d="M33 49c4 6 0 10-7 13"
-            fill="none"
-            stroke="#fff"
-            stroke-linecap="round"
-            stroke-width="3"
-          />
-        </svg>
-        <span>Missão Patinhas</span>
-      </a>
+    <header class="cabecalho">
+      <nav class="menu">
+        <div class="logo">
+          <img src="../assets/icons/logo-pata-transparente.png" alt="Logo do site" />
+          <h2 class="nomeLogo">Missão patinhas</h2>
+        </div>
 
-      <nav class="main-nav" aria-label="Navegação principal">
-        <a href="../index.html">Home</a>
-        <a href="./mural.html">Mural </a>
-        <a class="active" href="./cadastro_animal.html" aria-current="page"
-          >Cadastro</a
+        <div class="linksMenu">
+          <a class="linkMenu" href="../index.html">Início</a>
+          <a class="linkMenu" href="./mural.html">Mural</a>
+          <a class="linkMenu" href="./cadastro_animal.html" aria-current="page">Cadastro</a>
+          <a class="linkMenu" href="./detalhes_animal.html">Detalhes do Animal</a>
+          <a class="linkMenu" href="./planos.html" id="linkPlanos" hidden>Planos</a>
+        </div>
+
+        <button
+          type="button"
+          class="botaoMenu"
+          id="botaoMenu"
+          aria-label="Abrir menu"
+          aria-expanded="false"
         >
-        <a href="./detalhes_animal.html">Detalhes do Animal</a>
-        <a href="./planos.html">Planos</a>
-      </nav>
+          <i class="fa-solid fa-bars"></i>
+        </button>
 
-      <div class="account-links">
-        <a class="outline-button" href="./login.html">Login</a>
-        <a class="outline-button" href="./cadastro_usuario.html">Cadastre-se</a>
-      </div>
+        <div class="botoesMenu" id="botoesDeslogado">
+          <a class="login" href="./login.html">Login</a>
+          <a class="cadastro" href="./cadastro_usuario.html">Cadastre-se</a>
+        </div>
+
+        <div class="botoesMenu" id="botoesLogado" hidden>
+          <div class="perfilMenu">
+            <button type="button" class="perfil" id="botaoPerfil" aria-label="Perfil">
+              <i class="fa-solid fa-user"></i>
+            </button>
+            <button type="button" id="botaoSair">Sair da conta</button>
+          </div>
+        </div>
+      </nav>
     </header>
 
     <main class="page-content" id="formulario">
       <div class="page-heading">
-        <h1>Cadastro</h1>
-        <p>
+        <h1 id="titulo-cadastro">Cadastro</h1>
+        <p id="subtitulo-cadastro">
           Publique um animal perdido ou encontrado e ajude a reunir mais
           histórias felizes.
         </p>
       </div>
 
-      <form class="animal-form" id="animal-form">
+      <form class="animal-form" id="animal-form" novalidate>
         <section class="photo-section" aria-labelledby="photo-title">
-          <h2 id="photo-title">Foto do animal</h2>
-          <label class="upload-card" for="photo">
-            <span class="camera-icon" aria-hidden="true">▣</span>
-            <span class="upload-copy"
-              >Clique para adicionar uma foto do animal</span
+          <h2 id="photo-title">Fotos do animal</h2>
+          <label class="upload-card" for="photo" id="upload-card">
+            <span class="camera-icon" aria-hidden="true"
+              ><i class="fa-solid fa-camera"></i
+            ></span>
+            <span class="upload-copy">Clique para adicionar fotos do animal</span>
+            <span class="upload-hint"
+              >JPG ou PNG · até 4 fotos<br />Máx. 5 MB cada</span
             >
-            <span class="upload-hint">JPG ou PNG<br />Máx. 5 MB</span>
             <img
               class="photo-preview"
               id="photo-preview"
-              alt="Prévia da foto escolhida"
+              alt="Foto principal do animal"
               hidden
             />
             <input
@@ -112,8 +97,11 @@
               name="photo"
               type="file"
               accept="image/jpeg,image/png"
+              multiple
             />
           </label>
+          <ul class="lista-fotos" id="lista-fotos" aria-label="Fotos adicionadas"></ul>
+          <p class="contador-fotos" id="contador-fotos">0 de 4 fotos</p>
           <p class="field-error" id="photo-error" role="alert"></p>
         </section>
 
@@ -124,7 +112,7 @@
               id="name"
               name="name"
               type="text"
-              placeholder="Ex: Thor"
+              placeholder="Ex: Thor (ou “Sem nome”)"
               maxlength="60"
               required
             />
@@ -160,21 +148,69 @@
           </div>
         </div>
 
-        <div class="location-fields">
-          <div class="field">
-            <label for="region">Região onde foi visto</label>
-            <div class="input-with-icon">
-              <span aria-hidden="true">⌖</span>
-              <input
-                id="region"
-                name="region"
-                type="text"
-                placeholder="Ex: São Paulo - SP"
-                maxlength="100"
-                required
-              />
+        <section class="secao-localizacao" aria-labelledby="titulo-localizacao">
+          <div class="cabecalho-localizacao">
+            <h2 id="titulo-localizacao">Onde ele foi visto?</h2>
+            <p>
+              Digite o CEP para preencher o endereço automaticamente, ou
+              preencha os campos manualmente.
+            </p>
+          </div>
+
+          <div class="grade-localizacao">
+            <div class="campos-endereco">
+              <div class="field">
+                <label for="cep">CEP</label>
+                <div class="linha-cep">
+                  <input
+                    id="cep"
+                    name="cep"
+                    type="text"
+                    inputmode="numeric"
+                    autocomplete="postal-code"
+                    placeholder="00000-000"
+                    maxlength="9"
+                  />
+                  <button type="button" class="botao-cep" id="buscar-cep">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    Buscar
+                  </button>
+                </div>
+                <p class="status-cep" id="status-cep" role="status"></p>
+              </div>
+
+              <div class="field">
+                <label for="street">Rua</label>
+                <input id="street" name="street" type="text" maxlength="120" placeholder="Ex: Rua Fradique Coutinho" />
+              </div>
+
+              <div class="field">
+                <label for="neighborhood">Bairro</label>
+                <input id="neighborhood" name="neighborhood" type="text" maxlength="80" placeholder="Ex: Vila Madalena" />
+              </div>
+
+              <div class="field-row linha-cidade">
+                <div class="field">
+                  <label for="city">Cidade</label>
+                  <input id="city" name="city" type="text" maxlength="80" placeholder="Ex: São Paulo" required />
+                </div>
+                <div class="field">
+                  <label for="uf">Estado</label>
+                  <select id="uf" name="uf" required>
+                    <option value="">UF</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="reference">Ponto de referência</label>
+                <input id="reference" name="reference" type="text" maxlength="140" placeholder="Ex: perto da praça, em frente à padaria" />
+              </div>
             </div>
           </div>
+        </section>
+
+        <div class="location-fields">
           <div class="field">
             <label for="date">Data</label>
             <input id="date" name="date" type="date" required />
@@ -182,20 +218,24 @@
           <div class="field">
             <label for="phone">Contato</label>
             <div class="input-with-icon">
-              <span aria-hidden="true">☎</span>
+              <span aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
               <input
                 id="phone"
                 name="phone"
                 type="tel"
+                inputmode="tel"
                 placeholder="Ex: (11) 98765-4321"
-                maxlength="20"
+                maxlength="15"
                 required
               />
             </div>
           </div>
+          <p class="field-error erro-formulario" id="erro-formulario" role="alert"></p>
           <div class="submit-area">
-            <button class="submit-button" type="submit">
-              <span aria-hidden="true">➤</span> Publicar animal
+            <a class="botao-cancelar" id="cancelar" href="./mural.html">Cancelar</a>
+            <button class="submit-button" type="submit" id="botao-publicar">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              <span id="texto-publicar">Publicar animal</span>
             </button>
           </div>
         </div>
@@ -232,9 +272,8 @@
         &copy; 2026 Missão Patinhas. Todos os direitos reservados.
       </p>
     </footer>
-    <script>
-      window.PATINHAS_SEED = { animals: [] };
-    </script>
+    <script src="../js/animais.js"></script>
     <script src="../js/Cadastropet.js"></script>
+    <script src="../js/header.js"></script>
   </body>
 </html>

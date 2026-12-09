@@ -1,0 +1,248 @@
+body header.cabecalho {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 10px 15px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 20;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: 'Poppins', sans-serif;
+  color: #24563d;
+  text-align: left;
+}
+
+body .cabecalho .menu {
+  width: 100%;
+  background-color: #fff0e5;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 5px 8px 2px rgba(209, 129, 76, 0.65);
+  z-index: 1;
+}
+
+body .cabecalho .logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 0;
+  border: none;
+}
+
+body .cabecalho .logo img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+body .cabecalho .logo h2 {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: normal;
+  color: #24563d;
+  margin: 0;
+}
+
+body .cabecalho .linksMenu {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 18px;
+}
+
+body .cabecalho .linksMenu a {
+  text-decoration: none;
+  background: none;
+  color: #24563d;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0;
+  border-radius: 0;
+  transform: none;
+  transition: 0.3s;
+}
+
+body .cabecalho .linksMenu a[aria-current='page'] {
+  color: #24563d;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+body .cabecalho .linksMenu a:hover {
+  background-color: #527d58;
+  color: #ffffff;
+  padding: 8px 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  transform: none;
+}
+
+body .cabecalho .botoesMenu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+body .cabecalho .login,
+body .cabecalho .cadastro {
+  background-color: transparent;
+  border: 1px solid #527d58;
+  border-radius: 20px;
+  padding: 4px 12px;
+  color: #24563d;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+body .cabecalho .login:hover,
+body .cabecalho .cadastro:hover {
+  background-color: #527d58;
+  color: #ffffff;
+}
+
+body .cabecalho .perfilMenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body .cabecalho .perfil {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #527d58;
+  background-color: #e8e8e2;
+  color: #24563d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: 0.3s;
+}
+
+body .cabecalho .perfil:hover {
+  background-color: #527d58;
+  color: #ffffff;
+  transform: scale(1.08);
+}
+
+body .cabecalho #botaoSair {
+  background-color: #d98b52;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.2;
+  width: fit-content;
+  display: block;
+  margin: 6px auto 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+body .cabecalho #botaoSair:hover {
+  background-color: #527d58;
+}
+
+body .cabecalho .botaoMenu {
+  display: none;
+  background: none;
+  border: none;
+  color: #24563d;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+body .cabecalho [hidden] {
+  display: none !important;
+}
+
+@media (max-width: 1024px) {
+  body .cabecalho .menu {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  body .cabecalho .linksMenu {
+    gap: 10px;
+  }
+
+  body .cabecalho .linksMenu a {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 787px) {
+  body .cabecalho .menu {
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  body .cabecalho .botaoMenu {
+    display: block;
+    margin-left: auto;
+  }
+
+  body .cabecalho .linksMenu,
+  body .cabecalho .botoesMenu {
+    display: none;
+    width: 100%;
+  }
+
+  body .cabecalho .menu.aberto {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    padding: 15px 18px 20px;
+  }
+
+  body .cabecalho .menu.aberto .logo {
+    width: 100%;
+    padding-right: 40px;
+  }
+
+  body .cabecalho .menu.aberto .botaoMenu {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    margin: 0;
+    padding: 5px;
+  }
+
+  body .cabecalho .menu.aberto .linksMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  body .cabecalho .menu.aberto .botoesMenu:not([hidden]) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+}

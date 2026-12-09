@@ -68,8 +68,3 @@ if (botaoSair) {
     location.reload();
   });
 }
-
-console.log('botoesDeslogado:', botoesDeslogado);
-console.log('botoesLogado:', botoesLogado);
-console.log('linkPlanos:', linkPlanos);
-console.log('usuarioLogado:', usuarioLogado);
